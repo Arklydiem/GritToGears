@@ -22,3 +22,7 @@
 
 # Machine-specific Sodium data
 /config/sodium-fingerprint.json
+
+# Temporary spark profiler data
+/config/spark/tmp/
+/config/spark/tmp-client/

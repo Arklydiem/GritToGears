@@ -1,0 +1,43 @@
+# IsoCraft KubeJS
+
+IsoCraft runs from the local CurseForge instance. CurseForge manages the installed mods and launches Minecraft. [KubeJS documentation](https://kubejs.com/wiki/)
+
+## Script layout
+
+KubeJS loads scripts from subdirectories. Keep each script focused on a feature, a responsibility, or a mod.
+
+```text
+kubejs/
+├── startup_scripts/
+│   ├── registry/        Item, block, and other registry entries
+│   ├── lifecycle/       Pack initialization
+│   └── examples/        Startup event examples
+├── server_scripts/
+│   ├── recipes/         Recipes and machine integrations
+│   ├── tags/            Item, block, and fluid tags
+│   ├── loot/            Scripted loot changes
+│   ├── progression/     Access rules, stages, and quest integrations
+│   ├── events/          Gameplay and server events
+│   └── examples/        Server event examples
+└── client_scripts/
+    ├── tooltips/        Item tooltips
+    ├── ui/              Client interface and interactions
+    ├── recipe_viewer/   Recipe viewer presentation
+    └── examples/        Client event examples
+```
+
+Use English names for files, variables, and functions, and write explanatory code comments in French. Use `snake_case` for filenames, such as `server_scripts/recipes/machine_recipes.js`. Group related files in a subdirectory when a feature grows. Keep event handlers independent of file load order where practical.
+
+Check the installed mod versions before using an API. Use the local ProbeJS types as a reference and verify registry IDs against the installed mods or generated game data. Static checks and editor completion help catch mistakes before the in-game test.
+
+`assets/` supplies resource-pack files such as textures and translations. `data/` supplies datapack files such as loot tables and functions. KubeJS settings live in `config/`.
+
+## Reloading and testing
+
+| Change | How to apply it |
+| --- | --- |
+| Startup scripts, including registry changes | Restart Minecraft. |
+| Server scripts, recipes, tags, or datapack changes | Run `/reload` in a test world with command permissions, or reopen the world. |
+| Client scripts or resource-pack changes | Press `F3+T`. Rejoin the world to test a connection handler. |
+
+To test the three examples together, restart Minecraft and join a test world. Look for `[IsoCraft]` in `logs/kubejs/startup.log`, `client.log`, and `server.log`. The examples only write log messages. The modpack owner performs the in-game checks.

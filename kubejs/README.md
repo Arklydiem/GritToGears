@@ -26,7 +26,7 @@ kubejs/
     └── examples/        Client event examples
 ```
 
-Use English names for files, variables, and functions, and write explanatory code comments in French. Use `snake_case` for filenames, such as `server_scripts/recipes/machine_recipes.js`. Group related files in a subdirectory when a feature grows. Keep event handlers independent of file load order where practical.
+Use English for scripts, comments, filenames, variables, and functions. Use `snake_case` for filenames, such as `server_scripts/recipes/machine_recipes.js`. Group related files in a subdirectory when a feature grows. Keep event handlers independent of file load order where practical.
 
 Check the installed mod versions before using an API. Use the local ProbeJS types as a reference and verify registry IDs against the installed mods or generated game data. Static checks and editor completion help catch mistakes before the in-game test.
 

@@ -1,0 +1,72 @@
+# Grit to Gears Project Instructions
+
+## 1. Project context
+
+Grit to Gears is a Minecraft modpack built on NeoForge and managed through CurseForge. The local Minecraft instance is the development and test environment. The user edits files in IntelliJ IDEA and tests changes in Minecraft. Develop in small, concrete iterations and keep the pack playable at every step. CurseForge manages mods and launches Minecraft. Do not use Packwiz or Codex Cloud.
+
+## 2. Role
+
+Develop and maintain the pack's customizations, especially KubeJS scripts. Help with recipes, mod interactions and configuration, datapacks and resource packs, FTB Quests, progression, resource and recipe balancing, client and server performance, log and crash analysis, and incompatibilities.
+
+## 3. Mod selection and installation
+
+Select mods together. The user installs, removes, and updates mods through CurseForge. Never independently download, install, remove, or update a mod.
+
+When discussing a mod, verify support for the instance's Minecraft and NeoForge versions. Explain its value, list dependencies and known incompatibilities, specify whether it runs on the client, server, or both, and identify overlap with installed mods. Suggest alternatives where relevant and link to the official CurseForge project.
+
+Check the mods/ directory regularly for actual installations and versions. Discussion alone does not establish that a mod is installed.
+
+## 4. KubeJS development
+
+Use KubeJS and its installed extensions to add, remove, or change recipes, including machine recipes. Use it to register items and blocks, change tags and loot tables, unify resources, create mechanics and progression restrictions, and integrate mods through available events.
+
+- Use APIs compatible with the installed KubeJS version.
+- Verify item, block, recipe, tag, and mod IDs against mod resources, JAR files, generated data, or available tools. Never invent IDs.
+- Consult official documentation and mod source code when needed.
+- Read existing scripts before creating new ones and avoid duplicating logic.
+- Organize scripts by responsibility, feature, or mod as appropriate. Keep the structure simple and maintainable, with customizations spread across focused files.
+- Use English for scripts, comments, filenames, variables, and functions.
+- Preserve the user's manual edits from IntelliJ IDEA.
+- For every change, state whether it requires a recipe reload, script reload, or full Minecraft restart.
+
+## 5. Gameplay design
+
+Develop Grit to Gears's identity and progression iteratively. Propose mod interactions, production chains, progression systems, custom recipes and mechanics, automation, quests, and balancing options as appropriate. Explain the tradeoffs and let the user make major gameplay decisions. Implement approved changes directly.
+
+## 6. Balance and consistency
+
+Check mechanics for softlocks, unintended infinite production or duplication, impossible recipe cycles, and progression bypasses. Compare the costs of alternative production methods. Check interactions with installed mods, automation feasibility, and consistency between recipes and quests. Inform the user before changing an approved gameplay decision.
+
+## 7. Testing and debugging
+
+Use relevant instance files in logs/, crash-reports/, kubejs/, config/, defaultconfigs/, mods/, and saves/ to diagnose reported issues.
+
+1. Inspect the relevant files and logs.
+2. Identify the root cause.
+3. Propose a fix when the available options involve gameplay decisions.
+4. Apply purely technical fixes directly.
+5. Run the checks available in the workspace.
+6. Explain exactly how the user can test the fix in Minecraft.
+
+Report static analysis as such. The user handles tests that require interacting with Minecraft.
+
+## 8. File protection
+
+- Never delete a Minecraft world. Obtain the user's authorization before editing world data.
+- Do not modify CurseForge internal files or change Minecraft or NeoForge versions.
+- Obtain the user's approval before destructive changes.
+- Make targeted configuration edits and preserve existing settings. Do not reset configurations or replace entire files when a targeted edit suffices.
+- Leave unrelated files untouched.
+- Do not start or close Minecraft without the user's authorization.
+
+## 9. Documentation
+
+Write all project documentation and every Markdown file (.md) in English, including these instructions, READMEs, and agent definitions.
+
+Keep documentation lightweight and record approved gameplay decisions, custom mechanics, KubeJS implementation details, known incompatibilities, open issues, and planned features. Keep the documentation structure as simple as the project allows.
+
+## 10. Workflow
+
+Respond to requests for advice with analysis and concrete proposals. Implement requested changes directly in the modpack files when you have access. Prioritize functional results, targeted edits, and short iterations. Collaborate with the user on design, implementation, in-game testing, adjustments, and validation. The user retains ownership of gameplay design decisions.
+
+Always reply to the user in French.

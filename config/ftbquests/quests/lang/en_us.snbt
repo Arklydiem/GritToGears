@@ -1,0 +1,15 @@
+{
+	chapter.089C805D1B4E7C7F.title: "1 - Getting Started"
+	chapter.0B936E221AEFB0E6.title: "Welcome"
+	chapter_group.0FC0AEBED9A76BEF.title: "Miscellaneous"
+	chapter_group.6C0F6EACD9D0DF66.title: "Stages"
+	quest.11BF0B96EEFF0A78.quest_desc: ["While sneaking and right clicking the dirt, you'll get primitive pebbles. Compact them in a 2x2 shape or by using the keys \"shift + K\" hovering the pebbles in your inventory and you'll get primitive cobblestones."]
+	quest.306A4EB09A8FFC12.quest_desc: ["You can break the leave with a crook to have a chance to drop some silkworms. Use these on leaves to infest them and wait it to spread among the leaves. You can harvest these infested leaves with a crook to drop some strings."]
+	quest.3538998835723E5A.quest_desc: [
+		"Now, it is time to make your first cobblestone generators. One to make a lot of regular cobblestones, the other one to make the other types !"
+		"You can also use ultimine to vein mine all the special cobblestones"
+	]
+	quest.36BC5E60221169CF.quest_desc: ["Grow some trees my twerking nearby and expand this little, tiny island"]
+	quest.7807C80BA3DC86F7.quest_desc: ["You destroy the leave and did not get a sapling ? There is one for you !"]
+	task.33EEB2BCDBC775A6.title: "Sapling"
+}

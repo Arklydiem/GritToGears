@@ -1,0 +1,37 @@
+# Local editor files and generated ProbeJS data
+/.idea/
+/.probe/
+/.vscode/probejs.code-snippets
+
+# CurseForge instance metadata and managed downloads
+/.curseclient
+/minecraftinstance.json
+/downloads/
+/mods/
+
+# Minecraft runtime data and diagnostics
+/saves/
+/logs/
+/crash-reports/
+/screenshots/
+/local/
+/options.txt
+/command_history.txt
+/usercache.json
+/usernamecache.json
+
+# Machine-specific Sodium data
+/config/sodium-fingerprint.json
+
+# Temporary spark profiler data
+/config/spark/tmp/
+/config/spark/tmp-client/
+
+# Generated mod diagnostics and runtime data
+/.cache/
+/.mixin.out/
+/quantified-api.log
+/config/QuantifiedAPI/cache/
+/ftbteambases/pending_purge.json
+
+lookupHistory.json

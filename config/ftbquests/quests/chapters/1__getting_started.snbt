@@ -1,0 +1,446 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1__getting_started"
+	group: "6C0F6EACD9D0DF66"
+	icon: {
+		id: "grit_to_gears:primitive_alloy"
+	}
+	id: "089C805D1B4E7C7F"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:oak_sapling"
+			}
+			id: "7807C80BA3DC86F7"
+			rewards: [{
+				id: "44C98C68C0B7D489"
+				item: {
+					count: 1
+					id: "minecraft:oak_sapling"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "33EEB2BCDBC775A6"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7807C80BA3DC86F7"]
+			id: "36BC5E60221169CF"
+			tasks: [{
+				count: 16L
+				id: "47565245B7DE4652"
+				item: { count: 1, id: "minecraft:oak_log" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7807C80BA3DC86F7"]
+			id: "11BF0B96EEFF0A78"
+			tasks: [
+				{
+					id: "2297B6ADB9D4F8C8"
+					item: { count: 1, id: "grit_to_gears:primitive_pebble" }
+					type: "item"
+				}
+				{
+					id: "532CB6FB2E10C661"
+					item: { count: 1, id: "grit_to_gears:primitive_cobblestone" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["36BC5E60221169CF"]
+			id: "306A4EB09A8FFC12"
+			tasks: [
+				{
+					id: "3F892BD6FCD75C3B"
+					item: { count: 1, id: "exdeorum:crook" }
+					type: "item"
+				}
+				{
+					id: "508FB497721541C1"
+					item: { count: 1, id: "exdeorum:silkworm" }
+					type: "item"
+				}
+				{
+					id: "49AE0B320CB58A34"
+					item: { count: 1, id: "minecraft:string" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["306A4EB09A8FFC12"]
+			id: "5FE5C6F13129152F"
+			tasks: [
+				{
+					count: 9L
+					id: "79E175C451CBB55A"
+					item: { count: 1, id: "exdeorum:oak_sieve" }
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "0C5864E78D68EA8A"
+					item: { count: 1, id: "exdeorum:string_mesh" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["36BC5E60221169CF"]
+			id: "2D3A4B9BC700A7BE"
+			tasks: [
+				{
+					id: "7A6FC70736CB22D4"
+					item: { count: 1, id: "exdeorum:wooden_hammer" }
+					type: "item"
+				}
+				{
+					id: "66652623F4E57940"
+					item: { count: 1, id: "minecraft:stick" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"2D3A4B9BC700A7BE"
+				"11BF0B96EEFF0A78"
+			]
+			id: "690EEFC6DCDE1F99"
+			tasks: [{
+				id: "6D6C92480CA4B0D2"
+				item: { count: 1, id: "grit_to_gears:primitive_gravel" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"5FE5C6F13129152F"
+				"690EEFC6DCDE1F99"
+			]
+			id: "093F3122366F44E0"
+			tasks: [
+				{
+					id: "26F86DF90E386B70"
+					item: { count: 1, id: "havenpebbles:stone_pebble" }
+					type: "item"
+				}
+				{
+					id: "65FD8DE9334430AC"
+					item: { count: 1, id: "havenpebbles:andesite_pebble" }
+					type: "item"
+				}
+				{
+					id: "46E09883E1A74135"
+					item: { count: 1, id: "havenpebbles:granite_pebble" }
+					type: "item"
+				}
+				{
+					id: "7F9702AD14E943C5"
+					item: { count: 1, id: "havenpebbles:diorite_pebble" }
+					type: "item"
+				}
+				{
+					id: "5EAD290927CA0930"
+					item: { count: 1, id: "havenpebbles:tuff_pebble" }
+					type: "item"
+				}
+				{
+					id: "68AD97C691476A09"
+					item: { count: 1, id: "havenpebbles:dripstone_pebble" }
+					type: "item"
+				}
+				{
+					id: "799ED634D5948E73"
+					item: { count: 1, id: "havenpebbles:calcite_pebble" }
+					type: "item"
+				}
+				{
+					id: "37D11FF72E745BAD"
+					item: { count: 1, id: "havenpebbles:deepslate_pebble" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["093F3122366F44E0"]
+			id: "19291220CDB8009C"
+			tasks: [{
+				id: "165A5AC2FDE5B1E0"
+				item: { count: 1, id: "grit_to_gears:primitive_enriched_cobblestone" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["19291220CDB8009C"]
+			id: "2D897B7172E13002"
+			tasks: [
+				{
+					id: "64CA0F729655F274"
+					item: { count: 1, id: "grit_to_gears:primitive_enriched_gravel" }
+					type: "item"
+				}
+				{
+					id: "452BAA116FC6F48A"
+					item: { count: 1, id: "minecraft:flint" }
+					type: "item"
+				}
+				{
+					id: "22F46FFC21F8F66E"
+					item: { count: 1, id: "exdeorum:iron_ore_chunk" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2D897B7172E13002"]
+			id: "70EA75CD59116BB5"
+			tasks: [
+				{
+					id: "13C019151592DD67"
+					item: { count: 1, id: "minecraft:furnace" }
+					type: "item"
+				}
+				{
+					id: "0D9400C07934CB0C"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["70EA75CD59116BB5"]
+			id: "28C697FE8F2F11A4"
+			tasks: [{
+				id: "1266F52A188214CC"
+				item: { count: 1, id: "grit_to_gears:primitive_alloy" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"28C697FE8F2F11A4"
+				"1460648C00479DDD"
+			]
+			id: "6C1F64628AC9DA7B"
+			tasks: [{
+				id: "6E9C727C68768539"
+				item: { count: 1, id: "exdeorum:porcelain_crucible" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"6C1F64628AC9DA7B"
+				"7C925DE77F223DD9"
+			]
+			id: "3538998835723E5A"
+			tasks: [
+				{
+					id: "282F2DFAC05D8513"
+					item: { count: 1, id: "minecraft:lava_bucket" }
+					type: "item"
+				}
+				{
+					id: "45289B3D86E23595"
+					item: { count: 1, id: "grit_to_gears:primitive_enriched_cobblestone" }
+					type: "item"
+				}
+				{
+					id: "7274626156FE4A9F"
+					item: { count: 1, id: "minecraft:water_bucket" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["28C697FE8F2F11A4"]
+			id: "7C925DE77F223DD9"
+			tasks: [{
+				id: "71A64022D8032E98"
+				item: { count: 1, id: "exdeorum:oak_crucible" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"2D897B7172E13002"
+				"7C925DE77F223DD9"
+			]
+			hide_dependency_lines: true
+			id: "1460648C00479DDD"
+			tasks: [
+				{
+					id: "4D2707BF6FBBE467"
+					item: { count: 1, id: "minecraft:clay_ball" }
+					type: "item"
+				}
+				{
+					id: "34EB05314F069318"
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["28C697FE8F2F11A4"]
+			icon: {
+				id: "create:mechanical_press"
+			}
+			id: "3EECBD781813176A"
+			tasks: [
+				{
+					id: "70F66E3EF7C92310"
+					item: { count: 1, id: "create:mechanical_press" }
+					type: "item"
+				}
+				{
+					id: "40239E14F945C962"
+					item: { count: 1, id: "create:basin" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["3EECBD781813176A"]
+			icon: {
+				id: "exdeorum:iron_mesh"
+			}
+			id: "1240BE63C94728A9"
+			tasks: [
+				{
+					id: "1680A932A4D2D06E"
+					item: { count: 1, id: "grit_to_gears:alloy_mesh_fiber" }
+					type: "item"
+				}
+				{
+					id: "4A53BE6951EC3C24"
+					item: { count: 1, id: "exdeorum:iron_mesh" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1240BE63C94728A9"]
+			id: "39FBC34C425A969C"
+			tasks: [
+				{
+					id: "482D9FA0B0626804"
+					item: { count: 1, id: "minecraft:raw_copper" }
+					type: "item"
+				}
+				{
+					id: "3A94BD674F2041A4"
+					item: { count: 1, id: "alltheores:raw_zinc" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["39FBC34C425A969C"]
+			id: "017CD69B8205B53D"
+			tasks: [{
+				id: "68BD07EB606A6028"
+				item: { count: 1, id: "grit_to_gears:primitive_catalyst" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["39FBC34C425A969C"]
+			id: "0CEF30D70A778801"
+			tasks: [
+				{
+					id: "49448606FDC65C2D"
+					item: { count: 1, id: "create:mechanical_pump" }
+					type: "item"
+				}
+				{
+					id: "5E5C8231957A47C5"
+					item: { count: 1, id: "create:fluid_pipe" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"0CEF30D70A778801"
+				"017CD69B8205B53D"
+				"53C448B07D7155DA"
+			]
+			id: "4752169FA2178BC7"
+			shape: "gear"
+			size: 1.3125d
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "72E2CEB0B9ACAC0F"
+				item: { count: 1, id: "grit_to_gears:primitive_alloy" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 13.125d
+		}
+		{
+			dependencies: ["39FBC34C425A969C"]
+			id: "53C448B07D7155DA"
+			tasks: [{
+				id: "785CB26C99758A5D"
+				item: { count: 1, id: "create:mechanical_drill" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 12.0d
+		}
+	]
+}

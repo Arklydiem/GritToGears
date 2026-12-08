@@ -1,0 +1,4 @@
+// Compost colors for mechanicalexdeorum. You may add your own colors, change existing ones, or remove colors that aren't needed.
+incomplete_porcelain_egg, #6c6c6b
+porcelain_blaze_egg, #c6a58d
+unfired_porcelain_blaze_egg, #5b7886

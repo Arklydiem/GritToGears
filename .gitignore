@@ -29,7 +29,8 @@
 # Local JEI preferences, backups, and bookmarks
 /config/jei/client/*.ini
 /config/jei/**/*.bak*
-/config/jei/world/local/
+/config/jei_plus_plus-client-*.toml.bak
+/config/jei/world/
 lookupHistory.json
 
 # KubeJs

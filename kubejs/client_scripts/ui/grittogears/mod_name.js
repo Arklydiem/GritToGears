@@ -3,8 +3,6 @@ const GritToGearsTooltipElement = Java.loadClass('com.mojang.datafixers.util.Eit
 const GritToGearsComponent = Java.loadClass('net.minecraft.network.chat.Component')
 const GritToGearsItemRegistry = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ITEM
 
-Platform.setModName('grittogears', 'GritToGears')
-
 // JEI falls back to capitalizing namespaces that have no NeoForge mod container.
 NativeEvents.onEvent(GritToGearsTooltipEvent, event => {
     const stack = event.getItemStack()
@@ -14,7 +12,7 @@ NativeEvents.onEvent(GritToGearsTooltipEvent, event => {
     for (let index = 0; index < lines.size(); index++) {
         const line = lines.get(index).left().orElse(null)
         if (line instanceof GritToGearsComponent && line.getString() === 'Grittogears') {
-            lines.set(index, GritToGearsTooltipElement.left(GritToGearsComponent.literal('GritToGears').withStyle(line.getStyle())))
+            lines.set(index, GritToGearsTooltipElement.left(GritToGearsComponent.literal(global.gritToGearsDisplayName).withStyle(line.getStyle())))
         }
     }
 })

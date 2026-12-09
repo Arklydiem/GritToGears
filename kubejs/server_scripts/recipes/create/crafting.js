@@ -87,8 +87,12 @@ RecipeViewerEvents.removeEntriesCompletely('item', event => {
 
 ServerEvents.tags('block', event => {
     event.remove('create:casing', 'create:andesite_casing')
+    event.add('create:casing', 'create:primitive_alloy_casing')
+    event.add('minecraft:mineable/axe', 'create:primitive_alloy_casing')
+    event.add('minecraft:mineable/pickaxe', 'create:primitive_alloy_casing')
 })
 
 ServerEvents.tags('item', event => {
     event.remove('create:casing', 'create:andesite_casing')
+    event.add('create:casing', 'create:primitive_alloy_casing')
 })

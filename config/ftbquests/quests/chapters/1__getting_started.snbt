@@ -324,7 +324,10 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["28C697FE8F2F11A4"]
+			dependencies: [
+				"28C697FE8F2F11A4"
+				"25600D10A3DEC767"
+			]
 			icon: {
 				id: "create:mechanical_press"
 			}
@@ -441,6 +444,24 @@
 			}]
 			x: -1.0d
 			y: 12.0d
+		}
+		{
+			dependencies: ["28C697FE8F2F11A4"]
+			id: "25600D10A3DEC767"
+			tasks: [
+				{
+					id: "7751E21E14634295"
+					item: { count: 1, id: "minecraft:stripped_oak_log" }
+					type: "item"
+				}
+				{
+					id: "5219A404609F2295"
+					item: { count: 1, id: "create:andesite_casing" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 8.0d
 		}
 	]
 }

@@ -50,7 +50,7 @@ StartupEvents.postInit(() => {
 
     compressedCreateStoneIds().forEach(id => {
         const currentId = ResourceLocation.parse(id)
-        const legacyId = ResourceLocation.fromNamespaceAndPath('grit_to_gears', currentId.getPath())
+        const legacyId = ResourceLocation.fromNamespaceAndPath('grittogears', currentId.getPath())
         registries.BLOCK.addAlias(legacyId, currentId)
         registries.ITEM.addAlias(legacyId, currentId)
     })

@@ -12,7 +12,7 @@ function addPrimitiveAlias(registry, legacy, current) {
 
 function addFormerNamespaceAliases(registry, paths) {
     for (const path of paths) {
-        addPrimitiveAlias(registry, `grit_to_gears:${path}`, `grittogears:${path}`)
+        addPrimitiveAlias(registry, `grittogears:${path}`, `grittogears:${path}`)
     }
 }
 
@@ -25,7 +25,7 @@ function migratedPrimitiveBlockPaths() {
 StartupEvents.registry('block', () => {
     addFormerNamespaceAliases(PrimitiveAliasRegistries.BLOCK, migratedPrimitiveBlockPaths())
     for (const suffix of legacyPrimitiveBlocks) {
-        addPrimitiveAlias(PrimitiveAliasRegistries.BLOCK, `grit_to_gears:primal_${suffix}`, `grittogears:primitive_${suffix}`)
+        addPrimitiveAlias(PrimitiveAliasRegistries.BLOCK, `grittogears:primal_${suffix}`, `grittogears:primitive_${suffix}`)
     }
 })
 
@@ -33,7 +33,7 @@ StartupEvents.registry('item', () => {
     addFormerNamespaceAliases(PrimitiveAliasRegistries.ITEM,
         migratedPrimitiveBlockPaths().concat('primitive_pebble', 'primitive_alloy', 'alloy_mesh_fiber'))
     for (const suffix of legacyPrimitiveBlocks.concat('pebble')) {
-        addPrimitiveAlias(PrimitiveAliasRegistries.ITEM, `grit_to_gears:primal_${suffix}`, `grittogears:primitive_${suffix}`)
+        addPrimitiveAlias(PrimitiveAliasRegistries.ITEM, `grittogears:primal_${suffix}`, `grittogears:primitive_${suffix}`)
     }
-    addPrimitiveAlias(PrimitiveAliasRegistries.ITEM, 'grit_to_gears:iron_fragment', 'exdeorum:iron_ore_chunk')
+    addPrimitiveAlias(PrimitiveAliasRegistries.ITEM, 'grittogears:iron_fragment', 'exdeorum:iron_ore_chunk')
 })

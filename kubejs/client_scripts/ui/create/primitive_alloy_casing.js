@@ -16,6 +16,10 @@ NativeEvents.onEvent(PrimitiveCasingBakeEvent, event => {
     // Sharing the sprite shift keeps Create's encased parts connected to the casing.
     const shift = SpriteShifts.ANDESITE_CASING
     CreateClient.CASING_CONNECTIVITY.makeCasing(block, shift)
-    const models = ModelSwapper.getAllBlockStateModelLocations(block)
-    ModelSwapper.swapModels(event.getModels(), models, model => new CTModel(model, new EncasedCTBehaviour(shift)))
+    const models = event.getModels()
+    const behaviour = new EncasedCTBehaviour(shift)
+    ModelSwapper.getAllBlockStateModelLocations(block).forEach(location => {
+        const model = models.get(location)
+        if (model != null) models.put(location, new CTModel(model, behaviour))
+    })
 })

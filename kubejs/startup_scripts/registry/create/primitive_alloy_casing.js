@@ -13,7 +13,6 @@ StartupEvents.registry('block', event => {
         const original = PrimitiveCasingAllBlocks.ANDESITE_CASING.get()
         return new PrimitiveCasingBlock(PrimitiveCasingProperties.ofFullCopy(original))
     }).displayName('Primitive Alloy Casing')
-        .tag('create:casing', 'minecraft:mineable/axe', 'minecraft:mineable/pickaxe')
 })
 
 StartupEvents.registry('item', event => {
@@ -22,7 +21,7 @@ StartupEvents.registry('item', event => {
             PrimitiveCasingResourceLocation.parse(primitiveCasingId)
         )
         return new PrimitiveCasingBlockItem(block, new PrimitiveCasingItemProperties())
-    }).tag('create:casing')
+    })
 })
 
 for (const tab of ['create:base', 'create:palettes']) {

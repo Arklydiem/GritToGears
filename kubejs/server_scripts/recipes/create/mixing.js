@@ -26,20 +26,20 @@ ServerEvents.recipes(event => {
             type: 'create:mixing',
             ingredients: ingredients,
             results: [{ id: output, count: count }]
-        }).id(`create:mixing/${recipeId}`)
+        }).id(recipeId)
     }
 
-    mix('primitive_alloy', {
-        'grit_to_gears:primitive_enriched_cobblestone': 16
-    }, { 'minecraft:lava': 1000 }, 'grit_to_gears:primitive_alloy', 8)
+    mix('create:grittogears/mixing/primitive_alloy', {
+        'grittogears:primitive_enriched_cobblestone': 16
+    }, { 'minecraft:lava': 1000 }, 'grittogears:primitive_alloy', 8)
 
-    mix('primitive_catalyst',
+    mix('grittogears:mixing/primitive_catalyst',
         {
-            'grit_to_gears:primitive_alloy_block': 8,
+            'grittogears:primitive_alloy_block': 8,
             'alltheores:raw_zinc_block': 4,
             'minecraft:raw_copper_block': 4,
             'minecraft:raw_iron_block': 4
         },
         { 'minecraft:lava': 8000 },
-        'grit_to_gears:primitive_catalyst', 1)
+        'grittogears:primitive_catalyst', 1)
 })

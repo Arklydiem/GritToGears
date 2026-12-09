@@ -1,7 +1,7 @@
 // The press uses the basin for both multi-input mesh operations.
 ServerEvents.recipes(event => {
-    const alloy = 'grit_to_gears:primitive_alloy'
-    const fiber = 'grit_to_gears:alloy_mesh_fiber'
+    const alloy = 'grittogears:primitive_alloy'
+    const fiber = 'grittogears:alloy_mesh_fiber'
     const stringMesh = 'exdeorum:string_mesh'
 
     function pressMesh(id, input, result) {
@@ -9,7 +9,7 @@ ServerEvents.recipes(event => {
             type: 'create:compacting',
             ingredients: input.map(item => ({ item: item })),
             results: [{ id: result, count: 1 }]
-        }).id(`grit_to_gears:compacting/${id}`)
+        }).id(`${result.split(':')[0]}:compacting/${id}`)
     }
 
     pressMesh('alloy_mesh_fiber', [stringMesh].concat(Array(4).fill(alloy)), fiber)

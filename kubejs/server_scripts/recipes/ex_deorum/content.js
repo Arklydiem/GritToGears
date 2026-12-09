@@ -38,7 +38,7 @@ RecipeViewerEvents.removeEntries('fluid', event => {
 })
 
 ServerEvents.recipes(event => {
-    event.remove({ type: 'exdeorum:barrel_mixing', not: { mod: 'grit_to_gears' } })
+    event.remove({ type: 'exdeorum:barrel_mixing', not: { id: 'minecraft:grittogears/barrel_mixing/clay_ball' } })
     event.remove({ type: 'exdeorum:barrel_fluid_mixing' })
 
     // Clear the default sieve tables so Grit to Gears can define its own outputs.

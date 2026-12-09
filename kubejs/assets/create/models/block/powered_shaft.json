@@ -1,9 +1,9 @@
 {
 	"credit": "Made with Blockbench",
 	"textures": {
-		"2": "grit_to_gears:block/primitive_axis_top",
-		"3": "grit_to_gears:block/primitive_axis",
-		"particle": "grit_to_gears:block/primitive_axis"
+		"2": "grittogears:block/primitive_axis_top",
+		"3": "grittogears:block/primitive_axis",
+		"particle": "grittogears:block/primitive_axis"
 	},
 	"elements": [
 		{

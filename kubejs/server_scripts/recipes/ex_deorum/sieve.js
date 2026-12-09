@@ -1,7 +1,7 @@
 ServerEvents.generateData('after_mods', event => {
     function addSieveDrop(input, mesh, output, amount) {
         const path = `${input.split(':')[1]}/${mesh.split(':')[1]}/${output.split(':')[1]}`
-        event.json(`grit_to_gears:recipe/sieve/${path}.json`, {
+        event.json(`${output.split(':')[0]}:recipe/grittogears/sieve/${path}.json`, {
             type: 'exdeorum:sieve',
             ingredient: { item: input },
             mesh: { item: mesh },
@@ -25,7 +25,7 @@ ServerEvents.generateData('after_mods', event => {
         'minecraft:cherry_sapling',
         'minecraft:mangrove_propagule',
         'minecraft:azalea',
-        'minecraft:flowering_azaela',
+        'minecraft:flowering_azalea',
         'minecraft:carrot',
         'minecraft:potato',
         'minecraft:beetroot',
@@ -40,16 +40,16 @@ ServerEvents.generateData('after_mods', event => {
     }
 
     for (const rock of global.primitiveRocks) {
-        addSieveDrop('grit_to_gears:primitive_gravel', meshes.stringMesh, `havenpebbles:${rock.pebble}_pebble`, {
+        addSieveDrop('grittogears:primitive_gravel', meshes.stringMesh, `havenpebbles:${rock.pebble}_pebble`, {
             type: 'minecraft:uniform', min: 0, max: 1
         })
     }
 
     for (const mesh of [meshes.stringMesh, meshes.alloyMesh]) {
-        addSieveDrop('grit_to_gears:primitive_enriched_gravel', mesh, 'minecraft:flint', {type: 'minecraft:uniform', min: 0, max: 1})
-        addSieveDrop('grit_to_gears:primitive_enriched_gravel', mesh, 'exdeorum:iron_ore_chunk', {type: 'minecraft:uniform', min: 0, max: 2})
+        addSieveDrop('grittogears:primitive_enriched_gravel', mesh, 'minecraft:flint', {type: 'minecraft:uniform', min: 0, max: 1})
+        addSieveDrop('grittogears:primitive_enriched_gravel', mesh, 'exdeorum:iron_ore_chunk', {type: 'minecraft:uniform', min: 0, max: 2})
     }
-    addSieveDrop('grit_to_gears:primitive_enriched_gravel', meshes.alloyMesh, 'alltheores:raw_zinc', 1)
+    addSieveDrop('grittogears:primitive_enriched_gravel', meshes.alloyMesh, 'alltheores:raw_zinc', 1)
     // Copper supplies the pipes that feed lava into the final mixer.
-    addSieveDrop('grit_to_gears:primitive_enriched_gravel', meshes.alloyMesh, 'minecraft:raw_copper', 1)
+    addSieveDrop('grittogears:primitive_enriched_gravel', meshes.alloyMesh, 'minecraft:raw_copper', 1)
 })

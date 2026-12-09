@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "grit_to_gears:block/calcite_cobblestone"
-  }
-}

@@ -2,9 +2,9 @@
     "__comment": "Model generated using MrCrayfish's Model Creator (http://mrcrayfish.com/modelcreator/)",
 	"parent": "block/block",
     "textures": {
-		"particle": "grit_to_gears:block/primitive_axis",
-        "0": "grit_to_gears:block/primitive_axis",
-        "1": "grit_to_gears:block/primitive_axis_top"
+		"particle": "grittogears:block/primitive_axis",
+        "0": "grittogears:block/primitive_axis",
+        "1": "grittogears:block/primitive_axis_top"
     },
     "elements": [
         {

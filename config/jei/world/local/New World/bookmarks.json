@@ -8,5 +8,5 @@
   {"ingredient":{"id":"havenpebbles:diorite_pebble"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"havenpebbles:calcite_pebble"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"havenpebbles:dripstone_pebble"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"grit_to_gears:primitive_gravel"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"grittogears:primitive_gravel"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

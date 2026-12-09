@@ -160,7 +160,7 @@
 		
 		# Only used by the CUSTOM generator; resource location for the noise settings to use.
 		# Default: "minecraft:overworld"
-		noise_settings: "grit_to_gears:void"
+		noise_settings: "grittogears:void"
 		
 		# Only used by the CUSTOM and SIMPLE_VOID generators; if non-empty (e.g. 'minecraft:the_void'), the dimension will generate with only this biome. If empty, CUSTOM generator will use either 'biome_source_from_dimension' or an overworld-like biome distribution, and SIMPLE_VOID will use 'minecraft:the_void'
 		# Default: ""

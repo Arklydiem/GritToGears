@@ -4,7 +4,7 @@ ServerEvents.recipes(event => {
         const compressed = `allthecompressed:${stone}_${tier}x`
 
         event.shapeless(Item.of(lower, 9), [compressed])
-            .id(`grit_to_gears:decompress/${stone}_${tier}x`)
+            .id(`${lower.split(':')[0]}:grittogears/decompress/${stone}_${tier}x`)
     }
 
     for (const stone of Object.keys(global.compressedCreateStones)) {

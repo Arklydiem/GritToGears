@@ -12,7 +12,7 @@ ServerEvents.recipes(event => {
             result: { id: 'alltheores:zinc_ingot', count: 1 },
             experience: 0.7,
             cookingtime: ticks
-        }).id(`grit_to_gears:zinc_ingot_from_raw_${method}`)
+        }).id(`alltheores:zinc_ingot_from_raw_${method}`)
     }
 
     addZincCooking('smelting', 200)

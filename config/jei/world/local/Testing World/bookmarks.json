@@ -4,6 +4,8 @@
   {"ingredient":{"id":"create:mechanical_mixer"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"create:whisk"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"create:mechanical_press"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"grit_to_gears:alloy_mesh_fiber"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"recipe":"grit_to_gears:compacting/primitive_alloy_mesh","recipeType":"create:packing","bookmarkType":"RECIPE"}
+  {"ingredient":{"id":"grittogears:alloy_mesh_fiber"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"exdeorum:compacting/primitive_alloy_mesh","recipeType":"create:packing","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"create:fluid_pipe"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"grittogears:primitive_alloy"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

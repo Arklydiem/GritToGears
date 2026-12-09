@@ -1,47 +1,89 @@
 ServerEvents.recipes(event => {
+
+    function createShapeRecipe(event, number, output, pattern, indexes, finalId) {
+        event.shaped(number.toString() + 'x ' + output, pattern, indexes).id(finalId)
+    }
+
     const keptKinetics = [
         'cogwheel', 'large_cogwheel', 'large_cogwheel_from_little', 'water_wheel', 'hand_crank',
         'mechanical_mixer', 'fluid_pipe', 'mechanical_pump', 'fluid_tank', 'chute',
         'gearbox', 'vertical_gearbox', 'gearbox_from_conversion', 'vertical_gearbox_from_conversion'
     ]
     const keptKineticsIds = new RegExp('^create:crafting/kinetics/(?:' + keptKinetics.join('|') + ')$')
-    const kept = [{ id: keptKineticsIds }, { id: /^create:pressing\/(?:iron|copper)_ingot$/ }]
+    const kept = [
+        { id: keptKineticsIds },
+        { id: /^create:pressing\/(?:iron|copper)_ingot$/ },
+        { id: /^create:grittogears\// }
+    ]
     event.remove({ mod: 'create', not: kept })
     event.remove({ mod: 'create_mechanical_extruder' })
     event.remove({ mod: 'mechanicalexdeorum' })
-    event.replaceInput({ id: keptKineticsIds }, 'create:andesite_alloy', 'grit_to_gears:primitive_alloy')
+    event.remove({ output: 'create:andesite_alloy' })
+    event.remove({ output: 'create:andesite_alloy_block' })
+    event.replaceInput({}, 'create:andesite_alloy', 'grittogears:primitive_alloy')
+    event.replaceInput({}, 'create:andesite_alloy_block', 'grittogears:primitive_alloy_block')
 
-    event.shaped('grit_to_gears:primitive_alloy', ['PFP', 'FIF', 'PFP'], {
-        P: 'grit_to_gears:primitive_enriched_cobblestone', F: 'minecraft:flint', I: 'minecraft:iron_ingot'
-    }).id('grit_to_gears:primitive_alloy')
+    for (const [material, tag] of [['log', 'c:stripped_logs'], ['wood', 'c:stripped_woods']]) {
+        event.custom({
+            type: 'create:item_application',
+            ingredients: [{ tag: tag }, { item: 'grittogears:primitive_alloy' }],
+            results: [{ id: 'create:andesite_casing' }]
+        }).id(`create:grittogears/primitive_casing_from_${material}`)
+    }
+
+    createShapeRecipe(event,
+        1,
+        'grittogears:primitive_alloy',
+        [
+            'PFP',
+            'FIF',
+            'PFP'
+        ],
+        {
+            P: 'grittogears:primitive_enriched_cobblestone',
+            F: 'minecraft:flint',
+            I: 'minecraft:iron_ingot'
+        },
+        'create:grittogears/primitive_alloy'
+        )
+
     event.shaped('8x create:shaft', ['A', 'A'], {
-        A: 'grit_to_gears:primitive_alloy'
-    }).id('grit_to_gears:shaft')
-    event.shaped('grit_to_gears:primitive_alloy_block', ['AAA', 'AAA', 'AAA'], {
-        A: 'grit_to_gears:primitive_alloy'
-    }).id('grit_to_gears:primitive_alloy_block')
-    event.shapeless('9x grit_to_gears:primitive_alloy', ['grit_to_gears:primitive_alloy_block'])
-        .id('grit_to_gears:unpack_primitive_alloy_block')
+        A: 'grittogears:primitive_alloy'
+    }).id('create:grittogears/shaft')
+    event.shaped('grittogears:primitive_alloy_block', ['AAA', 'AAA', 'AAA'], {
+        A: 'grittogears:primitive_alloy'
+    }).id('create:grittogears/primitive_alloy_block')
+    event.shapeless('9x grittogears:primitive_alloy', ['grittogears:primitive_alloy_block'])
+        .id('create:grittogears/unpack_primitive_alloy_block')
     event.shaped('create:mechanical_press', ['S', 'I', 'C'], {
-        S: 'create:shaft', I: 'grit_to_gears:primitive_alloy_block', C: 'create:andesite_casing'
-    }).id('grit_to_gears:mechanical_press')
+        S: 'create:shaft', I: 'grittogears:primitive_alloy_block', C: 'create:andesite_casing'
+    }).id('create:grittogears/mechanical_press')
     event.shaped('create:basin', ['A A', 'A A', 'AAA'], {
-        A: 'grit_to_gears:primitive_alloy'
-    }).id('grit_to_gears:basin')
+        A: 'grittogears:primitive_alloy'
+    }).id('create:grittogears/basin')
     event.shaped('create:whisk', [' NA', 'CIC', 'AN '], {
-        A: 'grit_to_gears:primitive_alloy',
+        A: 'grittogears:primitive_alloy',
         C: 'alltheores:copper_plate',
         N: 'alltheores:nickel_plate',
         I: 'alltheores:iron_plate'
-    }).id('grit_to_gears:whisk')
+    }).id('create:grittogears/whisk')
     event.shaped('create:depot', ['A  ', 'C  ', '   '], {
-        A: 'grit_to_gears:primitive_alloy',
+        A: 'grittogears:primitive_alloy',
         C: 'create:andesite_casing'
-    }).id('grit_to_gears:depot')
+    }).id('create:grittogears/depot')
     event.shaped('create:mechanical_drill', [' N ', 'CAC', 'BBB'], {
-        A: 'grit_to_gears:primitive_alloy_block',
+        A: 'grittogears:primitive_alloy_block',
         N: 'alltheores:nickel_ingot',
         C: 'minecraft:copper_ingot',
         B: 'create:andesite_casing'
-    }).id('grit_to_gears:mechanical_drill')
+    }).id('create:grittogears/mechanical_drill')
+    event.shaped('create:fluid_pipe', ['   ', 'CAC', '   '], {
+        A: 'grittogears:primitive_alloy',
+        C: 'alltheores:copper_plate'
+    }).id('create:grittogears/fluid_pipe')
+})
+
+RecipeViewerEvents.removeEntriesCompletely('item', event => {
+    event.remove('create:andesite_alloy')
+    event.remove('create:andesite_alloy_block')
 })

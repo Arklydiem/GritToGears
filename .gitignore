@@ -30,6 +30,10 @@
 /config/jei/client/*.ini
 /config/jei/**/*.bak*
 /config/jei/world/local/
+lookupHistory.json
+
+# KubeJs
+/debug/
 
 # Temporary spark profiler data
 /config/spark/tmp/
@@ -42,4 +46,3 @@
 /config/QuantifiedAPI/cache/
 /ftbteambases/pending_purge.json
 
-lookupHistory.json

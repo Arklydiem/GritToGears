@@ -23,6 +23,11 @@
 # Machine-specific Sodium data
 /config/sodium-fingerprint.json
 
+# Local JEI preferences, backups, and bookmarks
+/config/jei/client/*.ini
+/config/jei/**/*.bak*
+/config/jei/world/local/
+
 # Temporary spark profiler data
 /config/spark/tmp/
 /config/spark/tmp-client/

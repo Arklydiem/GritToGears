@@ -139,16 +139,16 @@
 		entity_heads: true
 		entity_icon: {
 			"minecraft:creeper": true
-			"minecraft:zombie": true
-			"minecraft:glow_squid": true
-			"minecraft:bee": true
-			"minecraft:sheep": true
-			"minecraft:squid": true
-			"minecraft:bat": true
-			"minecraft:salmon": false
-			"minecraft:spider": true
 			"minecraft:drowned": true
+			"minecraft:salmon": false
+			"minecraft:sheep": true
+			"minecraft:bee": true
+			"minecraft:spider": true
 			"minecraft:skeleton": true
+			"minecraft:zombie": true
+			"minecraft:squid": true
+			"minecraft:glow_squid": true
+			"minecraft:bat": true
 		}
 		
 		# Minimap font scaling (values not a multiple of 0.5 may look bad)

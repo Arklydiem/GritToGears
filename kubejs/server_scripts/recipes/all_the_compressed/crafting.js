@@ -1,4 +1,5 @@
 ServerEvents.recipes(event => {
+    // Create stone decompression ------------------------------------------------
     function registerStoneDecompression(stone, tier) {
         const lower = tier === 1 ? `create:${stone}` : `allthecompressed:${stone}_${tier - 1}x`
         const compressed = `allthecompressed:${stone}_${tier}x`
@@ -14,9 +15,7 @@ ServerEvents.recipes(event => {
             }
         }
     }
-})
-
-ServerEvents.recipes(event => {
+    // Vanilla stone compression ------------------------------------------------
     const stones = ['cobblestone', 'granite', 'diorite', 'andesite', 'calcite', 'tuff', 'deepslate']
 
     for (const stone of stones) {

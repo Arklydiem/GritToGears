@@ -1,4 +1,5 @@
 ServerEvents.recipes(event => {
+    // Recipe examples ----------------------------------------------------------
     // Remove one vanilla recipe by its recipe ID.
     // event.remove({ id: 'minecraft:iron_pickaxe' })
 
@@ -15,19 +16,13 @@ ServerEvents.recipes(event => {
     }).id('minecraft:grittogears/ladder')
     */
 
-    const tools = [
-        'pickaxe', 'axe', 'shovel', 'hoe', 'sword'
-    ]
-    const armors = [
-        'helmet', 'chestplate', 'leggings', 'boots'
-    ]
-
-    for (const tool of tools) {
-        event.replaceInput({ id: `minecraft:iron_${tool}` },`minecraft:iron_ingot`,`alltheores:iron_plate`)
-    }
-    for (const armor of armors) {
-        event.replaceInput({ id: `minecraft:iron_${armor}` },`minecraft:iron_ingot`,`alltheores:iron_plate`)
+    // Iron tools ---------------------------------------------------------------
+    for (const tool of ['pickaxe', 'axe', 'shovel', 'hoe', 'sword']) {
+        event.replaceInput({ id: `minecraft:iron_${tool}` }, 'minecraft:iron_ingot', 'alltheores:iron_plate')
     }
 
-
+    // Iron armor ---------------------------------------------------------------
+    for (const piece of ['helmet', 'chestplate', 'leggings', 'boots']) {
+        event.replaceInput({ id: `minecraft:iron_${piece}` }, 'minecraft:iron_ingot', 'alltheores:iron_plate')
+    }
 })

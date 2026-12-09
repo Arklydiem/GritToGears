@@ -21,8 +21,8 @@ ServerEvents.recipes(event => {
         event.remove({ type: 'create:compacting', id: id })
     }
 
-    const alloy = 'grittogears:primitive_alloy'
-    const fiber = 'grittogears:alloy_mesh_fiber'
+    const alloy = 'create:primitive_alloy'
+    const fiber = 'exdeorum:alloy_mesh_fiber'
     const stringMesh = 'exdeorum:string_mesh'
 
     function pressMesh(id, input, result) {

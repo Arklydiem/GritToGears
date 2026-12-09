@@ -21,7 +21,7 @@ ServerEvents.recipes(event => {
     // Crucible --------------------------------------------------------------------------------------------------------
     event.shaped('exdeorum:porcelain_crucible', ['P P', 'P P', 'AAA'], {
         P: 'exdeorum:porcelain_clay_ball',
-        A: 'grittogears:primitive_alloy'
+        A: 'create:primitive_alloy'
     }).id('exdeorum:primitive_alloy_crucible')
 
 

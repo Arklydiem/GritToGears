@@ -4,7 +4,7 @@
 	filename: "1__getting_started"
 	group: "6C0F6EACD9D0DF66"
 	icon: {
-		id: "grittogears:primitive_alloy"
+		id: "create:primitive_alloy"
 	}
 	id: "089C805D1B4E7C7F"
 	images: [ ]
@@ -244,7 +244,7 @@
 			id: "28C697FE8F2F11A4"
 			tasks: [{
 				id: "1266F52A188214CC"
-				item: { count: 1, id: "grittogears:primitive_alloy" }
+				item: { count: 1, id: "create:primitive_alloy" }
 				type: "item"
 			}]
 			x: 0.0d
@@ -356,7 +356,7 @@
 			tasks: [
 				{
 					id: "1680A932A4D2D06E"
-					item: { count: 1, id: "grittogears:alloy_mesh_fiber" }
+					item: { count: 1, id: "exdeorum:alloy_mesh_fiber" }
 					type: "item"
 				}
 				{
@@ -428,7 +428,7 @@
 				consume_items: true
 				count: 64L
 				id: "72E2CEB0B9ACAC0F"
-				item: { count: 1, id: "grittogears:primitive_alloy" }
+				item: { count: 1, id: "create:primitive_alloy" }
 				type: "item"
 			}]
 			x: 0.0d

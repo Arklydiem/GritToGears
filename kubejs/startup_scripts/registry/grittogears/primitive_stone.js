@@ -15,8 +15,6 @@ StartupEvents.registry('item', event => {
     event.create('grittogears:primitive_pebble')
         .displayName('Primitive Pebble')
         .texture('grittogears:item/primitive_pebble')
-    event.create('grittogears:primitive_alloy').displayName('Primitive Alloy').texture('grittogears:item/primitive_alloy')
-    event.create('grittogears:alloy_mesh_fiber').displayName('Primitive Alloy Mesh Fiber').texture('minecraft:item/string')
 })
 
 StartupEvents.registry('block', event => {
@@ -56,9 +54,6 @@ StartupEvents.registry('block', event => {
             .hardness(0.6)
             .tagBlock('minecraft:mineable/shovel')
     }
-    event.create('grittogears:primitive_alloy_block').displayName('Primitive Alloy Block')
-        .textures({ all: 'grittogears:block/primitive_alloy_block', particle: 'grittogears:block/primitive_alloy_block' })
-        .hardness(3).tagBlock('minecraft:mineable/pickaxe')
     event.create('grittogears:primitive_catalyst').displayName('Primitive Catalyst')
         .textures({ all: 'minecraft:block/magma', particle: 'minecraft:block/magma' })
         .hardness(2).tagBlock('minecraft:mineable/pickaxe')

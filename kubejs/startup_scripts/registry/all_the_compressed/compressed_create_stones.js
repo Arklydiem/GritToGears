@@ -34,7 +34,7 @@ StartupEvents.registry('block', event => {
     }
 })
 
-function compressedCreateStoneIds() {
+global.compressedCreateStoneIds = function () {
     const ids = []
     for (const stone of Object.keys(global.compressedCreateStones)) {
         for (let tier = 1; tier <= 9; tier++) {
@@ -44,24 +44,12 @@ function compressedCreateStoneIds() {
     return ids
 }
 
-StartupEvents.postInit(() => {
-    const registries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
-    const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
-
-    compressedCreateStoneIds().forEach(id => {
-        const currentId = ResourceLocation.parse(id)
-        const legacyId = ResourceLocation.fromNamespaceAndPath('grittogears', currentId.getPath())
-        registries.BLOCK.addAlias(legacyId, currentId)
-        registries.ITEM.addAlias(legacyId, currentId)
-    })
-})
-
 StartupEvents.modifyCreativeTab('allthecompressed:creative_tab', event => {
-    event.add(compressedCreateStoneIds().map(id => Item.of(id)))
+    event.add(global.compressedCreateStoneIds().map(id => Item.of(id)))
 })
 
 StartupEvents.modifyCreativeTab('kubejs:tab', event => {
-    for (const id of compressedCreateStoneIds()) {
+    for (const id of global.compressedCreateStoneIds()) {
         event.removeFromParent(id)
     }
 })

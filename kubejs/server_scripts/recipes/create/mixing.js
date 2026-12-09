@@ -52,11 +52,11 @@ ServerEvents.recipes(event => {
 
     mix('create:grittogears/mixing/primitive_alloy', {
         'grittogears:primitive_enriched_cobblestone': 16
-    }, { 'minecraft:lava': 1000 }, 'grittogears:primitive_alloy', 8)
+    }, { 'minecraft:lava': 1000 }, 'create:primitive_alloy', 8)
 
     mix('grittogears:mixing/primitive_catalyst',
         {
-            'grittogears:primitive_alloy_block': 8,
+            'create:primitive_alloy_block': 8,
             'alltheores:raw_zinc_block': 4,
             'minecraft:raw_copper_block': 4,
             'minecraft:raw_iron_block': 4

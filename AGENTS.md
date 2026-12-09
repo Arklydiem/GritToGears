@@ -70,3 +70,7 @@ Keep documentation lightweight and record approved gameplay decisions, custom me
 Respond to requests for advice with analysis and concrete proposals. Implement requested changes directly in the modpack files when you have access. Prioritize functional results, targeted edits, and short iterations. Collaborate with the user on design, implementation, in-game testing, adjustments, and validation. The user retains ownership of gameplay design decisions.
 
 Always reply to the user in French.
+
+## 11. Namespace conventions
+
+Follow [the namespace conventions](docs/namespace-conventions.md) for registry IDs, associated assets and historical aliases.

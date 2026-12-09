@@ -52,10 +52,6 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
-  "mechanicalexdeorum": {
-    "mesh_data": true,
-    "progress_data": true
-  },
   "jadeaddons": {
     "equipment_requirement": ""
   },
@@ -102,5 +98,9 @@
   "functionalstorage": {
     "armory": true,
     "drawer": true
+  },
+  "modular_machinery_reborn": {
+    "machine_component_provider": true,
+    "hatch_component_provider": true
   }
 }

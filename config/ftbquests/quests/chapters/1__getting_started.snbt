@@ -455,8 +455,8 @@
 					type: "item"
 				}
 				{
-					id: "5219A404609F2295"
-					item: { count: 1, id: "create:andesite_casing" }
+					id: "372CDBBE2311D5C5"
+					item: { count: 1, id: "create:primitive_alloy_casing" }
 					type: "item"
 				}
 			]

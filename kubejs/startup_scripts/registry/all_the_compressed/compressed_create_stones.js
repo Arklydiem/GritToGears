@@ -12,7 +12,7 @@ StartupEvents.registry('block', event => {
         const texture = `create:block/palettes/stone_types/${definition.texture}`
 
         event.create(`allthecompressed:${stone}_${tier}x`)
-            .displayName(`Compressed ${definition.name} (${tier}x)`)
+            .displayName(`Compressed ${definition.name} ${tier}x`)
             .parentModel(`allthecompressed:block/cobblestone_${tier}x`)
             .textures({ all: texture, particle: texture })
             .renderType('cutout')
@@ -21,6 +21,10 @@ StartupEvents.registry('block', event => {
             .resistance(6)
             .requiresTool(true)
             .tagBlock('minecraft:mineable/pickaxe')
+            .item(item => {
+                const amount = String(9 ** tier).replace(/\B(?=(\d{3})+(?!\d))/g, ',')
+                item.tooltip(Text.white(`Total blocks: ${amount}`))
+            })
     }
 
     for (const stone of Object.keys(global.compressedCreateStones)) {

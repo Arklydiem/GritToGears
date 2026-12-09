@@ -46,3 +46,4 @@ lookupHistory.json
 /config/QuantifiedAPI/cache/
 /ftbteambases/pending_purge.json
 
+/config/ftbchunks-client.snbt

@@ -62,9 +62,9 @@ ServerEvents.generateData('after_mods', event => {
     sieve({mesh: meshes.alloyMesh, item: 'grittogears:primitive_enriched_gravel'},
         [
             {id: 'minecraft:flint', min: 1 , max: 2},
-            {id: 'exdeorum:iron_ore_chunk', min: 2 , max: 6},
-            {id: 'exdeorum:zinc_ore_chunk', min: 2 , max: 6},
-            {id: 'exdeorum:copper_ore_chunk', min: 2 , max: 6},
+            {id: 'exdeorum:iron_ore_chunk', min: 1 , max: 4},
+            {id: 'exdeorum:zinc_ore_chunk', min: 1 , max: 4},
+            {id: 'exdeorum:copper_ore_chunk', min: 1 , max: 4},
         ]
     )
 })

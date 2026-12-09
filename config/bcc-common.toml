@@ -1,0 +1,5 @@
+[general]
+modpackProjectID = 0
+modpackName = "Grit to Gears"
+modpackVersion = "0.1.0-beta.2"
+useMetadata = false

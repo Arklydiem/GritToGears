@@ -70,3 +70,24 @@ Keep documentation lightweight and record approved gameplay decisions, custom me
 Respond to requests for advice with analysis and concrete proposals. Implement requested changes directly in the modpack files when you have access. Prioritize functional results, targeted edits, and short iterations. Collaborate with the user on design, implementation, in-game testing, adjustments, and validation. The user retains ownership of gameplay design decisions.
 
 Always reply to the user in French.
+
+## 11. Namespace conventions
+
+Use **Grit to Gears** as the display name and keep **grittogears** as the technical namespace.
+
+Follow [the namespace conventions](docs/namespace-conventions.md) for registry IDs, associated assets and historical aliases.
+
+## 12. Release preparation
+
+- When preparing a modpack release, set `general.modpackVersion` in `config/bcc-common.toml` to the exact published modpack version, including any prerelease suffix.
+- Keep the BCC version unchanged during ordinary development changes. Keep `general.useMetadata = false` so BCC uses the declared version.
+- Include Better Compatibility Checker in both client and server packages. Select `config/bcc-common.toml` in the CurseForge client export and verify `overrides/config/bcc-common.toml` in the archive. Include the same file at `config/bcc-common.toml` in the server package.
+- Before publishing, inspect both archives and verify that the BCC name, version and metadata setting match, and that the version equals the published release version.
+
+### Export exclusions
+
+CurseForge export selections are independent of Git ignore rules. Stage publication files without changing the local instance and inspect the contents of both finished archives.
+
+- Exclude all of config/jei/world/, backup copies in config/jei/ (including both jei-client.ini.bak.1 files), and config/jei_plus_plus-client-*.toml.bak.
+- Exclude machine and personal state such as config/sodium-fingerprint.json, config/ftbchunks-client.snbt, options.txt, command and lookup histories, account caches, and servers.dat_old. Include servers.dat in the client export only when it intentionally contains the curated multiplayer list.
+- Exclude development worlds, logs, crash reports, debug output, screenshots, editor and ProbeJS metadata, generated caches and temporary files (including config/spark/tmp/ and config/spark/tmp-client/), and FTB Team Bases runtime state such as ftbteambases/pending_purge.json. Preserve intentional pack configs, datapacks and structure templates.

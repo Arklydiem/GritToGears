@@ -1,4 +1,25 @@
 ServerEvents.recipes(event => {
+    // inputs.items maps item IDs or #tags to counts.
+    // outputs.items lists { id, count, chance } entries; count and chance are optional.
+    // inputs.fluids and outputs.fluids map fluid IDs to mB. Omit unused fields.
+    function mixing(inputs, outputs, options) {
+        if (options === undefined) options = {}
+        return global.gtgCreateRecipe(event, 'create:mixing',
+            inputs.items || {},
+            outputs.items || [],
+            {
+                fluidInputs: inputs.fluids,
+                fluids: outputs.fluids,
+                time: options.time,
+                heat: options.heat
+            }
+        )
+    }
+
+    function removeRecipe(id) {
+        event.remove({ type: 'create:mixing', id: id })
+    }
+
     // Items use unit counts; fluids use mB. Pass {} for either unused input type.
     function mix(recipeId, items, fluids, output, count) {
         const itemEntries = Object.entries(items)
@@ -26,20 +47,20 @@ ServerEvents.recipes(event => {
             type: 'create:mixing',
             ingredients: ingredients,
             results: [{ id: output, count: count }]
-        }).id(`create:mixing/${recipeId}`)
+        }).id(recipeId)
     }
 
-    mix('primitive_alloy', {
-        'grit_to_gears:primitive_enriched_cobblestone': 16
-    }, { 'minecraft:lava': 1000 }, 'grit_to_gears:primitive_alloy', 8)
+    mix('create:grittogears/mixing/primitive_alloy', {
+        'grittogears:primitive_enriched_cobblestone': 16
+    }, { 'minecraft:lava': 1000 }, 'create:primitive_alloy', 8)
 
-    mix('primitive_catalyst',
+    mix('grittogears:mixing/primitive_catalyst',
         {
-            'grit_to_gears:primitive_alloy_block': 8,
+            'create:primitive_alloy_block': 8,
             'alltheores:raw_zinc_block': 4,
             'minecraft:raw_copper_block': 4,
             'minecraft:raw_iron_block': 4
         },
         { 'minecraft:lava': 8000 },
-        'grit_to_gears:primitive_catalyst', 1)
+        'grittogears:primitive_catalyst', 1)
 })

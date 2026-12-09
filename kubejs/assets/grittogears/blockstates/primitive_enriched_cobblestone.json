@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "grittogears:block/primitive_enriched_cobblestone"
+    }
+  }
+}

@@ -6,6 +6,7 @@
 # CurseForge instance metadata and managed downloads
 /.curseclient
 /minecraftinstance.json
+/user-prefs.json
 /downloads/
 /mods/
 
@@ -19,9 +20,21 @@
 /command_history.txt
 /usercache.json
 /usernamecache.json
+/servers.dat
+/servers.dat_old
 
 # Machine-specific Sodium data
 /config/sodium-fingerprint.json
+
+# Local JEI preferences, backups, and bookmarks
+/config/jei/client/*.ini
+/config/jei/**/*.bak*
+/config/jei_plus_plus-client-*.toml.bak
+/config/jei/world/
+lookupHistory.json
+
+# KubeJs
+/debug/
 
 # Temporary spark profiler data
 /config/spark/tmp/
@@ -34,4 +47,4 @@
 /config/QuantifiedAPI/cache/
 /ftbteambases/pending_purge.json
 
-lookupHistory.json
+/config/ftbchunks-client.snbt

@@ -12,7 +12,7 @@ StartupEvents.registry('block', event => {
         const texture = `create:block/palettes/stone_types/${definition.texture}`
 
         event.create(`allthecompressed:${stone}_${tier}x`)
-            .displayName(`Compressed ${definition.name} (${tier}x)`)
+            .displayName(`Compressed ${definition.name} ${tier}x`)
             .parentModel(`allthecompressed:block/cobblestone_${tier}x`)
             .textures({ all: texture, particle: texture })
             .renderType('cutout')
@@ -21,6 +21,10 @@ StartupEvents.registry('block', event => {
             .resistance(6)
             .requiresTool(true)
             .tagBlock('minecraft:mineable/pickaxe')
+            .item(item => {
+                const amount = String(9 ** tier).replace(/\B(?=(\d{3})+(?!\d))/g, ',')
+                item.tooltip(Text.white(`Total blocks: ${amount}`))
+            })
     }
 
     for (const stone of Object.keys(global.compressedCreateStones)) {
@@ -30,7 +34,7 @@ StartupEvents.registry('block', event => {
     }
 })
 
-function compressedCreateStoneIds() {
+global.compressedCreateStoneIds = function () {
     const ids = []
     for (const stone of Object.keys(global.compressedCreateStones)) {
         for (let tier = 1; tier <= 9; tier++) {
@@ -40,24 +44,12 @@ function compressedCreateStoneIds() {
     return ids
 }
 
-StartupEvents.postInit(() => {
-    const registries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
-    const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
-
-    compressedCreateStoneIds().forEach(id => {
-        const currentId = ResourceLocation.parse(id)
-        const legacyId = ResourceLocation.fromNamespaceAndPath('grit_to_gears', currentId.getPath())
-        registries.BLOCK.addAlias(legacyId, currentId)
-        registries.ITEM.addAlias(legacyId, currentId)
-    })
-})
-
 StartupEvents.modifyCreativeTab('allthecompressed:creative_tab', event => {
-    event.add(compressedCreateStoneIds().map(id => Item.of(id)))
+    event.add(global.compressedCreateStoneIds().map(id => Item.of(id)))
 })
 
 StartupEvents.modifyCreativeTab('kubejs:tab', event => {
-    for (const id of compressedCreateStoneIds()) {
+    for (const id of global.compressedCreateStoneIds()) {
         event.removeFromParent(id)
     }
 })

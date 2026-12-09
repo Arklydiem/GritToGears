@@ -1,0 +1,15 @@
+{
+  "id": "grittogears:starter_island",
+  "display": {
+    "description": "Grit to Gears Starter Island"
+  },
+  "construction": {
+    "structure_location": "grittogears:starter_island",
+    "y_pos": 99
+  },
+  "spawn_offset": [-1, 0, 0],
+  "dimension": {
+    "private": false,
+    "dimension_id": "ftbteambases:bases"
+  }
+}

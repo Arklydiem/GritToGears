@@ -1,10 +1,12 @@
 ServerEvents.recipes(event => {
+    // Stick tiers --------------------------------------------------------------
     for (const tier of ['copper', 'iron', 'diamond', 'netherite']) {
         event.remove({ id: `constructionstick:${tier}_stick` })
     }
 
+    // Primitive Alloy Stick ----------------------------------------------------
     event.shaped('constructionstick:copper_stick', ['  A', ' S ', 'A  '], {
-        A: 'grit_to_gears:primitive_alloy',
+        A: 'create:primitive_alloy',
         S: 'constructionstick:wooden_stick'
-    }).id('grit_to_gears:primitive_alloy_stick')
+    }).id('constructionstick:primitive_alloy_stick')
 })

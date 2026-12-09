@@ -16,11 +16,6 @@ const excludedExDeorumItemPaths = [
     'crushed_blackstone', 'crushed_deepslate', 'crushed_end_stone', 'crushed_netherrack',
     'andesite_pebble', 'basalt_pebble', 'blackstone_pebble', 'calcite_pebble',
     'deepslate_pebble', 'diorite_pebble', 'granite_pebble', 'stone_pebble', 'tuff_pebble',
-    'aluminum_ore_chunk', 'boron_ore_chunk', 'cobalt_ore_chunk', 'copper_ore_chunk',
-    'gold_ore_chunk', 'iridium_ore_chunk', 'lead_ore_chunk',
-    'lithium_ore_chunk', 'magnesium_ore_chunk', 'nickel_ore_chunk', 'osmium_ore_chunk',
-    'platinum_ore_chunk', 'silver_ore_chunk', 'thorium_ore_chunk', 'tin_ore_chunk',
-    'uranium_ore_chunk', 'zinc_ore_chunk',
     'crimson_nylium_spores', 'warped_nylium_spores', 'mycelium_spores', 'grass_seeds',
     'cooked_silkworm', 'wood_chippings',
     'random_armor_trim', 'sculk_core', 'end_cake'
@@ -38,7 +33,7 @@ RecipeViewerEvents.removeEntries('fluid', event => {
 })
 
 ServerEvents.recipes(event => {
-    event.remove({ type: 'exdeorum:barrel_mixing', not: { mod: 'grit_to_gears' } })
+    event.remove({ type: 'exdeorum:barrel_mixing', not: { id: 'minecraft:grittogears/barrel_mixing/clay_ball' } })
     event.remove({ type: 'exdeorum:barrel_fluid_mixing' })
 
     // Clear the default sieve tables so Grit to Gears can define its own outputs.

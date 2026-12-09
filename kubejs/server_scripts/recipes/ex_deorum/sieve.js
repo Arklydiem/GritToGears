@@ -1,13 +1,13 @@
+ServerEvents.recipes(event => {
+    function removeSieve(id) {
+        event.remove({ type: 'exdeorum:sieve', id: id })
+    }
+})
+
 ServerEvents.generateData('after_mods', event => {
-    function addSieveDrop(input, mesh, output, amount) {
-        const path = `${input.split(':')[1]}/${mesh.split(':')[1]}/${output.split(':')[1]}`
-        event.json(`grit_to_gears:recipe/sieve/${path}.json`, {
-            type: 'exdeorum:sieve',
-            ingredient: { item: input },
-            mesh: { item: mesh },
-            result: { id: output, count: 1 },
-            result_amount: amount
-        })
+    // Each outputs.items entry accepts id, min, max, chance (0 to 100%) or count.
+    function sieve(inputs, outputs) {
+        global.gtgSieveDrops(event, 'exdeorum:sieve', inputs, outputs)
     }
 
     const meshes = {
@@ -15,41 +15,56 @@ ServerEvents.generateData('after_mods', event => {
         alloyMesh: 'exdeorum:iron_mesh'
     }
 
-    const dirtDrops = [
-        'minecraft:oak_sapling',
-        'minecraft:spruce_sapling',
-        'minecraft:birch_sapling',
-        'minecraft:jungle_sapling',
-        'minecraft:acacia_sapling',
-        'minecraft:dark_oak_sapling',
-        'minecraft:cherry_sapling',
-        'minecraft:mangrove_propagule',
-        'minecraft:azalea',
-        'minecraft:flowering_azaela',
-        'minecraft:carrot',
-        'minecraft:potato',
-        'minecraft:beetroot',
-        'minecraft:sugar_cane',
-        'minecraft:bamboo'
-    ]
+    // Dirt String Mesh ------------------------------------------------------------------------------------------------
+    sieve({ mesh: meshes.stringMesh, item: 'minecraft:dirt' },
+        [
+            { id: 'minecraft:oak_sapling', chance: 1 },
+            { id: 'minecraft:spruce_sapling', chance: 1 },
+            { id: 'minecraft:birch_sapling', chance: 1 },
+            { id: 'minecraft:jungle_sapling', chance: 1 },
+            { id: 'minecraft:acacia_sapling', chance: 1 },
+            { id: 'minecraft:dark_oak_sapling', chance: 1 },
+            { id: 'minecraft:cherry_sapling', chance: 1 },
+            { id: 'minecraft:mangrove_propagule', chance: 1 },
+            { id: 'minecraft:azalea', chance: 1 },
+            { id: 'minecraft:flowering_azalea', chance: 1 },
+            { id: 'minecraft:carrot', chance: 25 },
+            { id: 'minecraft:potato', chance: 25 },
+            { id: 'minecraft:beetroot', chance: 25 },
+            { id: 'minecraft:sugar_cane', chance: 25 },
+            { id: 'minecraft:bamboo', chance: 25 },
+        ]
+    )
 
-    for (const drop of dirtDrops) {
-        addSieveDrop('minecraft:dirt', meshes.stringMesh, `${drop}`, {
-            type: 'minecraft:uniform', min: 0, max: 1
-        })
-    }
+    // Primitive Gravel String Mesh ------------------------------------------------------------------------------------
+    sieve({mesh: meshes.stringMesh, item: 'grittogears:primitive_gravel'},
+        [
+            {id: `havenpebbles:stone_pebble`, min: 0 , max: 2},
+            {id: `havenpebbles:andesite_pebble`, min: 0 , max: 2},
+            {id: `havenpebbles:granite_pebble`, min: 0 , max: 2},
+            {id: `havenpebbles:diorite_pebble`, min: 0 , max: 2},
+            {id: `havenpebbles:tuff_pebble`, min: 0 , max: 2},
+            {id: `havenpebbles:calcite_pebble`, min: 0 , max: 2},
+            {id: `havenpebbles:dripstone_pebble`, min: 0 , max: 2},
+            {id: `havenpebbles:deepslate_pebble`, min: 0 , max: 2},
+        ]
+    )
 
-    for (const rock of global.primitiveRocks) {
-        addSieveDrop('grit_to_gears:primitive_gravel', meshes.stringMesh, `havenpebbles:${rock.pebble}_pebble`, {
-            type: 'minecraft:uniform', min: 0, max: 1
-        })
-    }
+    // Primitive Enriched Gravel String Mesh ---------------------------------------------------------------------------
+    sieve({mesh: meshes.stringMesh, item: 'grittogears:primitive_enriched_gravel'},
+        [
+            {id: 'minecraft:flint', min: 0 , max: 1},
+            {id: 'exdeorum:iron_ore_chunk', min: 0 , max: 3},
+        ]
+    )
 
-    for (const mesh of [meshes.stringMesh, meshes.alloyMesh]) {
-        addSieveDrop('grit_to_gears:primitive_enriched_gravel', mesh, 'minecraft:flint', {type: 'minecraft:uniform', min: 0, max: 1})
-        addSieveDrop('grit_to_gears:primitive_enriched_gravel', mesh, 'exdeorum:iron_ore_chunk', {type: 'minecraft:uniform', min: 0, max: 2})
-    }
-    addSieveDrop('grit_to_gears:primitive_enriched_gravel', meshes.alloyMesh, 'alltheores:raw_zinc', 1)
-    // Copper supplies the pipes that feed lava into the final mixer.
-    addSieveDrop('grit_to_gears:primitive_enriched_gravel', meshes.alloyMesh, 'minecraft:raw_copper', 1)
+    // Primitive Enriched Gravel PrimitiveAlloy Mesh -------------------------------------------------------------------
+    sieve({mesh: meshes.alloyMesh, item: 'grittogears:primitive_enriched_gravel'},
+        [
+            {id: 'minecraft:flint', min: 1 , max: 2},
+            {id: 'exdeorum:iron_ore_chunk', min: 1 , max: 4},
+            {id: 'exdeorum:zinc_ore_chunk', min: 1 , max: 4},
+            {id: 'exdeorum:copper_ore_chunk', min: 1 , max: 4},
+        ]
+    )
 })

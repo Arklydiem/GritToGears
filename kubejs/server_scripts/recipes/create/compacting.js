@@ -1,7 +1,28 @@
 // The press uses the basin for both multi-input mesh operations.
 ServerEvents.recipes(event => {
-    const alloy = 'grit_to_gears:primitive_alloy'
-    const fiber = 'grit_to_gears:alloy_mesh_fiber'
+    // inputs.items maps item IDs or #tags to counts.
+    // outputs.items lists { id, count, chance } entries; count and chance are optional.
+    // inputs.fluids and outputs.fluids map fluid IDs to mB. Omit unused fields.
+    function compacting(inputs, outputs, options) {
+        if (options === undefined) options = {}
+        return global.gtgCreateRecipe(event, 'create:compacting',
+            inputs.items || {},
+            outputs.items || [],
+            {
+                fluidInputs: inputs.fluids,
+                fluids: outputs.fluids,
+                time: options.time,
+                heat: options.heat
+            }
+        )
+    }
+
+    function removeRecipe(id) {
+        event.remove({ type: 'create:compacting', id: id })
+    }
+
+    const alloy = 'create:primitive_alloy'
+    const fiber = 'exdeorum:alloy_mesh_fiber'
     const stringMesh = 'exdeorum:string_mesh'
 
     function pressMesh(id, input, result) {
@@ -9,7 +30,7 @@ ServerEvents.recipes(event => {
             type: 'create:compacting',
             ingredients: input.map(item => ({ item: item })),
             results: [{ id: result, count: 1 }]
-        }).id(`grit_to_gears:compacting/${id}`)
+        }).id(`${result.split(':')[0]}:compacting/${id}`)
     }
 
     pressMesh('alloy_mesh_fiber', [stringMesh].concat(Array(4).fill(alloy)), fiber)

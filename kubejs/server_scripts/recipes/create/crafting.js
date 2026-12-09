@@ -12,7 +12,6 @@ ServerEvents.recipes(event => {
     const keptKineticsIds = new RegExp('^create:crafting/kinetics/(?:' + keptKinetics.join('|') + ')$')
     const kept = [
         { id: keptKineticsIds },
-        { id: /^create:pressing\/(?:iron|copper)_ingot$/ },
         { id: /^create:grittogears\// }
     ]
     event.remove({ mod: 'create', not: kept })

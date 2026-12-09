@@ -1,5 +1,26 @@
 // The press uses the basin for both multi-input mesh operations.
 ServerEvents.recipes(event => {
+    // inputs.items maps item IDs or #tags to counts.
+    // outputs.items lists { id, count, chance } entries; count and chance are optional.
+    // inputs.fluids and outputs.fluids map fluid IDs to mB. Omit unused fields.
+    function compacting(inputs, outputs, options) {
+        if (options === undefined) options = {}
+        return global.gtgCreateRecipe(event, 'create:compacting',
+            inputs.items || {},
+            outputs.items || [],
+            {
+                fluidInputs: inputs.fluids,
+                fluids: outputs.fluids,
+                time: options.time,
+                heat: options.heat
+            }
+        )
+    }
+
+    function removeRecipe(id) {
+        event.remove({ type: 'create:compacting', id: id })
+    }
+
     const alloy = 'grittogears:primitive_alloy'
     const fiber = 'grittogears:alloy_mesh_fiber'
     const stringMesh = 'exdeorum:string_mesh'

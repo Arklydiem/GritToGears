@@ -22,11 +22,14 @@ ServerEvents.recipes(event => {
     event.replaceInput({}, 'create:andesite_alloy_block', 'grittogears:primitive_alloy_block')
 
     // Primitive Casing ---------------------------------------------------------
+    const primitiveCasing = 'create:primitive_alloy_casing'
+    event.replaceInput({}, 'create:andesite_casing', primitiveCasing)
+    event.replaceOutput({}, 'create:andesite_casing', primitiveCasing)
     for (const [material, tag] of [['log', 'c:stripped_logs'], ['wood', 'c:stripped_woods']]) {
         event.custom({
             type: 'create:item_application',
             ingredients: [{ tag: tag }, { item: 'grittogears:primitive_alloy' }],
-            results: [{ id: 'create:andesite_casing' }]
+            results: [{ id: primitiveCasing }]
         }).id(`create:grittogears/primitive_casing_from_${material}`)
     }
 
@@ -49,7 +52,7 @@ ServerEvents.recipes(event => {
 
     // Machines and fluid transport ---------------------------------------------
     event.shaped('create:mechanical_press', ['S', 'I', 'C'], {
-        S: 'create:shaft', I: 'grittogears:primitive_alloy_block', C: 'create:andesite_casing'
+        S: 'create:shaft', I: 'grittogears:primitive_alloy_block', C: primitiveCasing
     }).id('create:grittogears/mechanical_press')
     event.shaped('create:basin', ['A A', 'A A', 'AAA'], {
         A: 'grittogears:primitive_alloy'
@@ -62,13 +65,13 @@ ServerEvents.recipes(event => {
     }).id('create:grittogears/whisk')
     event.shaped('create:depot', ['A  ', 'C  ', '   '], {
         A: 'grittogears:primitive_alloy',
-        C: 'create:andesite_casing'
+        C: primitiveCasing
     }).id('create:grittogears/depot')
     event.shaped('create:mechanical_drill', [' N ', 'CAC', 'BBB'], {
         A: 'grittogears:primitive_alloy_block',
         N: 'alltheores:nickel_ingot',
         C: 'minecraft:copper_ingot',
-        B: 'create:andesite_casing'
+        B: primitiveCasing
     }).id('create:grittogears/mechanical_drill')
     event.shaped('create:fluid_pipe', ['   ', 'CAC', '   '], {
         A: 'grittogears:primitive_alloy',
@@ -79,4 +82,13 @@ ServerEvents.recipes(event => {
 RecipeViewerEvents.removeEntriesCompletely('item', event => {
     event.remove('create:andesite_alloy')
     event.remove('create:andesite_alloy_block')
+    event.remove('create:andesite_casing')
+})
+
+ServerEvents.tags('block', event => {
+    event.remove('create:casing', 'create:andesite_casing')
+})
+
+ServerEvents.tags('item', event => {
+    event.remove('create:casing', 'create:andesite_casing')
 })

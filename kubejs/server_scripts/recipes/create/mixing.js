@@ -1,4 +1,25 @@
 ServerEvents.recipes(event => {
+    // inputs.items maps item IDs or #tags to counts.
+    // outputs.items lists { id, count, chance } entries; count and chance are optional.
+    // inputs.fluids and outputs.fluids map fluid IDs to mB. Omit unused fields.
+    function mixing(inputs, outputs, options) {
+        if (options === undefined) options = {}
+        return global.gtgCreateRecipe(event, 'create:mixing',
+            inputs.items || {},
+            outputs.items || [],
+            {
+                fluidInputs: inputs.fluids,
+                fluids: outputs.fluids,
+                time: options.time,
+                heat: options.heat
+            }
+        )
+    }
+
+    function removeRecipe(id) {
+        event.remove({ type: 'create:mixing', id: id })
+    }
+
     // Items use unit counts; fluids use mB. Pass {} for either unused input type.
     function mix(recipeId, items, fluids, output, count) {
         const itemEntries = Object.entries(items)

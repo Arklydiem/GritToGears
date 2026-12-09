@@ -25,4 +25,9 @@ ServerEvents.recipes(event => {
     }).id('exdeorum:primitive_alloy_crucible')
 
 
+    // Chunks ----------------------------------------------------------------------------------------------------------
+    event.shaped('minecraft:raw_iron', ['CC', 'CC'], { C: 'exdeorum:iron_ore_chunk' }).id('exdeorum:raw_iron_from_chunks')
+    event.shaped('minecraft:raw_copper', ['CC', 'CC'], { C: 'exdeorum:copper_ore_chunk' }).id('exdeorum:raw_copper_from_chunks')
+    event.shaped('alltheores:raw_zinc', ['CC', 'CC'], { C: 'exdeorum:zinc_ore_chunk' }).id('exdeorum:raw_zinc_from_chunks')
+
 })

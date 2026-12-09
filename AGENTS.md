@@ -74,3 +74,10 @@ Always reply to the user in French.
 ## 11. Namespace conventions
 
 Follow [the namespace conventions](docs/namespace-conventions.md) for registry IDs, associated assets and historical aliases.
+
+## 12. Release preparation
+
+- When preparing a modpack release, set `general.modpackVersion` in `config/bcc-common.toml` to the exact published modpack version, including any prerelease suffix.
+- Keep the BCC version unchanged during ordinary development changes. Keep `general.useMetadata = false` so BCC uses the declared version.
+- Include Better Compatibility Checker in both client and server packages. Select `config/bcc-common.toml` in the CurseForge client export and verify `overrides/config/bcc-common.toml` in the archive. Include the same file at `config/bcc-common.toml` in the server package.
+- Before publishing, inspect both archives and verify that the BCC name, version and metadata setting match, and that the version equals the published release version.

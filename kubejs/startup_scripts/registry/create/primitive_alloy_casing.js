@@ -31,3 +31,7 @@ for (const tab of ['create:base', 'create:palettes']) {
         if (tab === 'create:palettes') event.add(Item.of(primitiveCasingId))
     })
 }
+
+StartupEvents.modifyCreativeTab('kubejs:tab', event => {
+    event.removeFromParent('create:andesite_casing')
+})

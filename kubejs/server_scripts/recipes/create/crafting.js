@@ -1,3 +1,9 @@
+// KubeJS Create example inside serverevents.recipes.
+// event.recipes.create.item_application({
+//     results: [{ id: 'create:primitive_alloy_casing' }],
+//     ingredients: [{ item: 'minecraft:stripped_oak_log' }, { item: 'create:primitive_alloy' }]
+// })
+
 ServerEvents.recipes(event => {
 
     // Recipe allowlist ---------------------------------------------------------

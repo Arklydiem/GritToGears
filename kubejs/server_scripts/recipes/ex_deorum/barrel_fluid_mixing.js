@@ -1,3 +1,10 @@
+// KubeJS Ex Deorum example inside serverevents.recipes. This base recipe is removed by the pack's recipe filters.
+// event.recipes.exdeorum.barrel_fluid_mixing({
+//     result: { id: 'minecraft:obsidian', count: 1 },
+//     base_fluid: { fluid: 'minecraft:lava', amount: 1000 },
+//     additive_fluid: { fluid: 'minecraft:water' }
+// })
+
 ServerEvents.generateData('after_mods', event => {
     // Fields: inputs.fluids, inputs.additiveFluid, outputs.items.
     function barrel_fluid_mixing(inputs, outputs) {

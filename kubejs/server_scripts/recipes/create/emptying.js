@@ -1,3 +1,6 @@
+// KubeJS Create example inside serverevents.recipes.
+// event.recipes.create.emptying(['minecraft:glass_bottle', Fluid.of('create:honey', 250)], ['minecraft:honey_bottle'])
+
 ServerEvents.recipes(event => {
     const type = 'create:emptying'
 

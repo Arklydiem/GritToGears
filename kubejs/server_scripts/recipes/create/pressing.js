@@ -1,3 +1,9 @@
+// KubeJS Create example inside serverevents.recipes. Named fields keep the item tag from being interpreted as a fluid tag.
+// event.recipes.create.pressing({
+//     results: [{ id: 'alltheores:iron_plate' }],
+//     ingredients: [{ tag: 'c:ingots/iron' }]
+// })
+
 ServerEvents.recipes(event => {
     const ingotMaterials = [
         'aluminum', 'brass', 'bronze', 'constantan', 'copper', 'electrum',

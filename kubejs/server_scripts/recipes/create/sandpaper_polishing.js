@@ -1,3 +1,6 @@
+// KubeJS Create example inside serverevents.recipes.
+// event.recipes.create.sandpaper_polishing(['create:polished_rose_quartz'], ['create:rose_quartz'])
+
 ServerEvents.recipes(event => {
     const type = 'create:sandpaper_polishing'
 

@@ -1,3 +1,6 @@
+// KubeJS Create example inside serverevents.recipes.
+// event.recipes.create.cutting(['minecraft:stripped_oak_log'], ['minecraft:oak_log'], 50)
+
 ServerEvents.recipes(event => {
     const type = 'create:cutting'
 

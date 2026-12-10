@@ -1,3 +1,6 @@
+// KubeJS Create example inside serverevents.recipes.
+// event.recipes.create.crushing(['minecraft:sand'], ['minecraft:gravel'], 100)
+
 ServerEvents.recipes(event => {
     const type = 'create:crushing'
 

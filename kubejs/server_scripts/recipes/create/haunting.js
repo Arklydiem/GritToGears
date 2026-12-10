@@ -1,3 +1,6 @@
+// KubeJS Create example inside serverevents.recipes.
+// event.recipes.create.haunting(['minecraft:infested_stone'], ['minecraft:stone'])
+
 ServerEvents.recipes(event => {
     const type = 'create:haunting'
 

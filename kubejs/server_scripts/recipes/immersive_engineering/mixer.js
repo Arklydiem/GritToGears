@@ -1,0 +1,9 @@
+// Immersive Engineering JS example using the fields from immersiveengineering:mixer/concrete.
+// ServerEvents.recipes(event => {
+//     event.recipes.immersiveengineering.mixer({
+//         energy: 3200,
+//         fluid: {amount: 500, tag: 'minecraft:water'},
+//         inputs: [{basePredicate: {tag: 'c:sands'}, count: 2}, {tag: 'c:gravels'}, {tag: 'c:clay'}],
+//         result: {amount: 500, id: 'immersiveengineering:concrete'}
+//     }).id('grittogears:examples/mixer/concrete')
+// })

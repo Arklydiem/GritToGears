@@ -1,3 +1,6 @@
+// KubeJS Create example inside serverevents.recipes.
+// event.recipes.create.splashing(['create:weathered_iron_window_pane'], ['create:industrial_iron_window_pane'])
+
 ServerEvents.recipes(event => {
     const type = 'create:splashing'
 

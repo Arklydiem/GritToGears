@@ -1,3 +1,7 @@
+// KubeJS Ex Deorum example inside serverevents.recipes.
+// event.recipes.exdeorum.crucible_heat_source('grittogears:primitive_catalyst', 8)
+//     .id('grittogears:grittogears/crucible_heat_source/grittogears/primitive_catalyst')
+
 ServerEvents.recipes(event => {
     function removeCrucibleHeat(id) {
         event.remove({ type: 'exdeorum:crucible_heat_source', id: id })

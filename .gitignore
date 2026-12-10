@@ -48,3 +48,4 @@ lookupHistory.json
 /ftbteambases/pending_purge.json
 
 /config/ftbchunks-client.snbt
+/config/bcc-*.bak

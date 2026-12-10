@@ -21,6 +21,13 @@ ServerEvents.recipes(event => {
     event.replaceInput({}, 'create:andesite_alloy', 'create:primitive_alloy')
     event.replaceInput({}, 'create:andesite_alloy_block', 'create:primitive_alloy_block')
 
+    // Fluid Pipe
+    event.remove({ id: 'create:crafting/kinetics/fluid_pipe' })
+    event.shaped('create:fluid_pipe', ['   ', 'CAC', '   '], {
+        A: 'create:primitive_alloy',
+        C: 'alltheores:copper_plate'
+    }).id('create:grittogears/fluid_pipe')
+
     // Primitive Casing ---------------------------------------------------------
     const primitiveCasing = 'create:primitive_alloy_casing'
     event.replaceInput({}, 'create:andesite_casing', primitiveCasing)
@@ -73,10 +80,7 @@ ServerEvents.recipes(event => {
         C: 'minecraft:copper_ingot',
         B: primitiveCasing
     }).id('create:grittogears/mechanical_drill')
-    event.shaped('create:fluid_pipe', ['   ', 'CAC', '   '], {
-        A: 'create:primitive_alloy',
-        C: 'alltheores:copper_plate'
-    }).id('create:grittogears/fluid_pipe')
+
 })
 
 RecipeViewerEvents.removeEntriesCompletely('item', event => {

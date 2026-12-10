@@ -7,8 +7,12 @@ ServerEvents.recipes(event => {
     ]
 
     function pressPlate(material, ingredientTag) {
-        event.recipes.create.pressing([`alltheores:${material}_plate`], [`#${ingredientTag}`])
-            .id(`create:grittogears/pressing/${material}_plate`)
+        // The positional Create builder interprets bare tag strings as fluid inputs.
+        event.custom({
+            type: 'create:pressing',
+            ingredients: [{ tag: ingredientTag }],
+            results: [{ id: `alltheores:${material}_plate` }]
+        }).id(`create:grittogears/pressing/${material}_plate`)
     }
 
     for (const material of ingotMaterials) {

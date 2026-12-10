@@ -60,7 +60,7 @@ ServerEvents.recipes(event => {
     event.shaped('create:whisk', [' NA', 'CIC', 'AN '], {
         A: 'create:primitive_alloy',
         C: 'alltheores:copper_plate',
-        N: 'alltheores:nickel_plate',
+        N: 'alltheores:zinc_plate',
         I: 'alltheores:iron_plate'
     }).id('create:grittogears/whisk')
     event.shaped('create:depot', ['A  ', 'C  ', '   '], {
@@ -69,7 +69,7 @@ ServerEvents.recipes(event => {
     }).id('create:grittogears/depot')
     event.shaped('create:mechanical_drill', [' N ', 'CAC', 'BBB'], {
         A: 'create:primitive_alloy_block',
-        N: 'alltheores:nickel_ingot',
+        N: 'alltheores:zinc_ingot',
         C: 'minecraft:copper_ingot',
         B: primitiveCasing
     }).id('create:grittogears/mechanical_drill')

@@ -324,10 +324,7 @@
 			y: 6.0d
 		}
 		{
-			dependencies: [
-				"28C697FE8F2F11A4"
-				"25600D10A3DEC767"
-			]
+			dependencies: ["25600D10A3DEC767"]
 			icon: {
 				id: "create:mechanical_press"
 			}
@@ -345,7 +342,7 @@
 				}
 			]
 			x: 0.0d
-			y: 9.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["3EECBD781813176A"]
@@ -366,7 +363,7 @@
 				}
 			]
 			x: 0.0d
-			y: 10.0d
+			y: 11.0d
 		}
 		{
 			dependencies: ["1240BE63C94728A9"]
@@ -384,7 +381,7 @@
 				}
 			]
 			x: 0.0d
-			y: 11.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["39FBC34C425A969C"]
@@ -395,7 +392,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 12.0d
+			y: 13.0d
 		}
 		{
 			dependencies: ["39FBC34C425A969C"]
@@ -413,7 +410,7 @@
 				}
 			]
 			x: 1.0d
-			y: 12.0d
+			y: 13.0d
 		}
 		{
 			dependencies: [
@@ -432,7 +429,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 13.125d
+			y: 14.4375d
 		}
 		{
 			dependencies: ["39FBC34C425A969C"]
@@ -443,7 +440,7 @@
 				type: "item"
 			}]
 			x: -1.0d
-			y: 12.0d
+			y: 13.0d
 		}
 		{
 			dependencies: ["28C697FE8F2F11A4"]
@@ -452,6 +449,7 @@
 				{
 					id: "7751E21E14634295"
 					item: { count: 1, id: "minecraft:stripped_oak_log" }
+					optional_task: true
 					type: "item"
 				}
 				{
@@ -460,8 +458,8 @@
 					type: "item"
 				}
 			]
-			x: 1.0d
-			y: 8.0d
+			x: 0.0d
+			y: 9.0d
 		}
 	]
 }

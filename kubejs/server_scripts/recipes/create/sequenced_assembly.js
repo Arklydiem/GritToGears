@@ -1,3 +1,11 @@
+// KubeJS Create example inside serverevents.recipes.
+// event.recipes.create.sequenced_assembly(['create:precision_mechanism'], 'create:golden_sheet', [
+//     event.recipes.create.deploying(
+//         ['create:incomplete_precision_mechanism'],
+//         ['create:incomplete_precision_mechanism', 'create:cogwheel']
+//     )
+// ]).transitionalItem('create:incomplete_precision_mechanism').loops(5)
+
 ServerEvents.recipes(event => {
     const type = 'create:sequenced_assembly'
 

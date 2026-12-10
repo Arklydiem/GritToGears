@@ -1,3 +1,6 @@
+// KubeJS Ex Deorum example inside serverevents.recipes.
+// event.recipes.exdeorum.compressed_hammer('exdeorum:crushed_deepslate', '#exdeorum:compressed/cobbled_deepslate', 9)
+
 ServerEvents.generateData('after_mods', event => {
     // The pack removes compressed hammer recipes outside its own namespace.
     // Fields: inputs.items, outputs.items.

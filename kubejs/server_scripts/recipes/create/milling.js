@@ -1,3 +1,10 @@
+// KubeJS Create example inside ServerEvents.recipes.
+// event.recipes.create.milling({
+//     results: [{ id: 'minecraft:wheat_seeds', chance: 0.25 }],
+//     ingredients: [{ item: 'minecraft:short_grass' }],
+//     processing_time: 50
+// })
+
 ServerEvents.recipes(event => {
     const type = 'create:milling'
 

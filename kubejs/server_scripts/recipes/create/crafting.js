@@ -1,3 +1,9 @@
+// KubeJS Create example inside serverevents.recipes.
+// event.recipes.create.item_application({
+//     results: [{ id: 'create:primitive_alloy_casing' }],
+//     ingredients: [{ item: 'minecraft:stripped_oak_log' }, { item: 'create:primitive_alloy' }]
+// })
+
 ServerEvents.recipes(event => {
 
     // Recipe allowlist ---------------------------------------------------------
@@ -20,6 +26,13 @@ ServerEvents.recipes(event => {
     event.remove({ output: 'create:andesite_alloy_block' })
     event.replaceInput({}, 'create:andesite_alloy', 'create:primitive_alloy')
     event.replaceInput({}, 'create:andesite_alloy_block', 'create:primitive_alloy_block')
+
+    // Fluid Pipe
+    event.remove({ id: 'create:crafting/kinetics/fluid_pipe' })
+    event.shaped('create:fluid_pipe', ['   ', 'CAC', '   '], {
+        A: 'create:primitive_alloy',
+        C: 'alltheores:copper_plate'
+    }).id('create:grittogears/fluid_pipe')
 
     // Primitive Casing ---------------------------------------------------------
     const primitiveCasing = 'create:primitive_alloy_casing'
@@ -60,7 +73,7 @@ ServerEvents.recipes(event => {
     event.shaped('create:whisk', [' NA', 'CIC', 'AN '], {
         A: 'create:primitive_alloy',
         C: 'alltheores:copper_plate',
-        N: 'alltheores:nickel_plate',
+        N: 'alltheores:zinc_plate',
         I: 'alltheores:iron_plate'
     }).id('create:grittogears/whisk')
     event.shaped('create:depot', ['A  ', 'C  ', '   '], {
@@ -69,14 +82,11 @@ ServerEvents.recipes(event => {
     }).id('create:grittogears/depot')
     event.shaped('create:mechanical_drill', [' N ', 'CAC', 'BBB'], {
         A: 'create:primitive_alloy_block',
-        N: 'alltheores:nickel_ingot',
+        N: 'alltheores:zinc_ingot',
         C: 'minecraft:copper_ingot',
         B: primitiveCasing
     }).id('create:grittogears/mechanical_drill')
-    event.shaped('create:fluid_pipe', ['   ', 'CAC', '   '], {
-        A: 'create:primitive_alloy',
-        C: 'alltheores:copper_plate'
-    }).id('create:grittogears/fluid_pipe')
+
 })
 
 RecipeViewerEvents.removeEntriesCompletely('item', event => {

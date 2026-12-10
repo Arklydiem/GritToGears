@@ -1,3 +1,7 @@
+// KubeJS Ex Deorum example inside serverevents.recipes.
+// event.recipes.exdeorum.barrel_mixing('minecraft:clay_ball', 'grittogears:primitive_enriched_gravel', Fluid.of('minecraft:water', 1000))
+//     .id('minecraft:grittogears/barrel_mixing/clay_ball')
+
 ServerEvents.recipes(event => {
     function removeBarrelMixing(id) {
         event.remove({ type: 'exdeorum:barrel_mixing', id: id })

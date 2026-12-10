@@ -1,3 +1,6 @@
+// KubeJS Ex Deorum example inside serverevents.recipes. This is a single fixed-quantity drop. See the pack helper for variable quantities.
+// event.recipes.exdeorum.sieve('minecraft:carrot', 'minecraft:dirt', 'exdeorum:string_mesh').chance(0.25)
+
 ServerEvents.recipes(event => {
     function removeSieve(id) {
         event.remove({ type: 'exdeorum:sieve', id: id })

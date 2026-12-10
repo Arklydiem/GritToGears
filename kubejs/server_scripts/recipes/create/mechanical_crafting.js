@@ -1,3 +1,9 @@
+// KubeJS Create example inside serverevents.recipes.
+// event.recipes.create.mechanical_crafting('create:cogwheel', [' A ', 'ASA', ' A '], {
+//     A: 'create:primitive_alloy',
+//     S: 'create:shaft'
+// })
+
 ServerEvents.recipes(event => {
     const type = 'create:mechanical_crafting'
 

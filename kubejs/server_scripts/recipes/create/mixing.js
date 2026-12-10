@@ -1,3 +1,9 @@
+// KubeJS Create example inside serverevents.recipes.
+// event.recipes.create.mixing(['8x create:primitive_alloy'], [
+//     '16x grittogears:primitive_enriched_cobblestone',
+//     Fluid.of('minecraft:lava', 1000)
+// ])
+
 ServerEvents.recipes(event => {
     // inputs.items maps item IDs or #tags to counts.
     // outputs.items lists { id, count, chance } entries; count and chance are optional.

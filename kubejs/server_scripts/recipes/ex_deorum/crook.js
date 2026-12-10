@@ -1,3 +1,10 @@
+// KubeJS Ex Deorum example inside serverevents.recipes.
+// event.recipes.exdeorum.crook({
+//     result: { id: 'exdeorum:silkworm', count: 1 },
+//     block_predicate: { block: 'exdeorum:infested_leaves', state: { fully_infested: 'true' } },
+//     chance: 0.01
+// })
+
 ServerEvents.generateData('after_mods', event => {
     // Fields: inputs.blockPredicate, outputs.items.
     function crook(inputs, outputs) {

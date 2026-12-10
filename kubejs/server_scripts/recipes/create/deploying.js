@@ -1,3 +1,9 @@
+// KubeJS Create example inside serverevents.recipes.
+// event.recipes.create.deploying({
+//     results: [{ id: 'create:cogwheel' }],
+//     ingredients: [{ item: 'create:shaft' }, { tag: 'minecraft:planks' }]
+// })
+
 ServerEvents.recipes(event => {
     const type = 'create:deploying'
 

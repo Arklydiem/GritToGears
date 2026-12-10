@@ -1,3 +1,6 @@
+// KubeJS Create example inside serverevents.recipes.
+// event.recipes.create.item_application(['create:primitive_alloy_casing'], ['minecraft:stripped_oak_log', 'create:primitive_alloy'])
+
 ServerEvents.recipes(event => {
     const type = 'create:item_application'
 

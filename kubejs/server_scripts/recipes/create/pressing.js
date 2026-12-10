@@ -1,17 +1,10 @@
+// KubeJS Create example inside serverevents.recipes. Named fields keep the item tag from being interpreted as a fluid tag.
+// event.recipes.create.pressing({
+//     results: [{ id: 'alltheores:iron_plate' }],
+//     ingredients: [{ tag: 'c:ingots/iron' }]
+// })
+
 ServerEvents.recipes(event => {
-    // Fields: inputs.items, outputs.items.
-    function pressing(inputs, outputs) {
-        const input = inputs.items[0]
-        const output = outputs.items[0].id
-        let count = outputs.items[0].count
-        if (count === undefined) count = 1
-        return global.gtgCreateRecipe(event, 'create:pressing', [input], [{ id: output, count: count }])
-    }
-
-    function removeRecipe(id) {
-        event.remove({ type: 'create:pressing', id: id })
-    }
-
     const ingotMaterials = [
         'aluminum', 'brass', 'bronze', 'constantan', 'copper', 'electrum',
         'enderium', 'gold', 'invar', 'iridium', 'iron', 'lead', 'lumium',
@@ -20,6 +13,7 @@ ServerEvents.recipes(event => {
     ]
 
     function pressPlate(material, ingredientTag) {
+        // The positional Create builder interprets bare tag strings as fluid inputs.
         event.custom({
             type: 'create:pressing',
             ingredients: [{ tag: ingredientTag }],

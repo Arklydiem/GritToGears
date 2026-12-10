@@ -1,3 +1,9 @@
+// KubeJS Create example inside serverevents.recipes.
+// event.recipes.create.compacting(['exdeorum:alloy_mesh_fiber'], [
+//     'exdeorum:string_mesh',
+//     '4x create:primitive_alloy'
+// ])
+
 // The press uses the basin for both multi-input mesh operations.
 ServerEvents.recipes(event => {
     // inputs.items maps item IDs or #tags to counts.

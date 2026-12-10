@@ -1,3 +1,6 @@
+// KubeJS Ex Deorum example inside serverevents.recipes.
+// event.recipes.exdeorum.water_crucible(Fluid.of('minecraft:water', 150), 'minecraft:moss_block')
+
 ServerEvents.generateData('after_mods', event => {
     // Fields: inputs.items, outputs.fluids.
     function water_crucible(inputs, outputs) {

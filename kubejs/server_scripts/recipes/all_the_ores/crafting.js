@@ -28,7 +28,7 @@ ServerEvents.recipes(event => {
 
     for (const ore of ['copper', 'iron', 'gold', 'zinc', 'tin', 'nickel', 'lead', 'osmium', 'aluminum', 'silver']) {
         event.shapeless(`4x alltheores:${ore}_dust`,
-            ['#alltheores:ore_hammers',`3x #c:raw_materials/${ore}}`])
+            ['#alltheores:ore_hammers',`3x #c:raw_materials/${ore}`])
             .id(`alltheores:crafting/hammer/${ore}/dust_from_raw`)
     }
 })

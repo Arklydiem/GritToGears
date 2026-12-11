@@ -1,0 +1,27 @@
+// KubeJS Create example inside serverevents.recipes.
+// event.recipes.create.item_application({
+//     results: [{ id: 'create:primitive_alloy_casing' }],
+//     ingredients: [{ item: 'minecraft:stripped_oak_log' }, { item: 'create:primitive_alloy' }]
+// })
+
+ServerEvents.recipes(event => {
+    event.remove({ mod: 'immersiveengineering' })
+})
+
+RecipeViewerEvents.removeEntriesCompletely('item', event => {
+    // event.remove('create:andesite_alloy')
+    // event.remove('create:andesite_alloy_block')
+    // event.remove('create:andesite_casing')
+})
+
+ServerEvents.tags('block', event => {
+    // event.remove('create:casing', 'create:andesite_casing')
+    // event.add('create:casing', 'create:primitive_alloy_casing')
+    // event.add('minecraft:mineable/axe', 'create:primitive_alloy_casing')
+    // event.add('minecraft:mineable/pickaxe', 'create:primitive_alloy_casing')
+})
+
+ServerEvents.tags('item', event => {
+    // event.remove('create:casing', 'create:andesite_casing')
+    // event.add('create:casing', 'create:primitive_alloy_casing')
+})

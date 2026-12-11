@@ -9,7 +9,8 @@
 		"Now, it is time to make your first cobblestone generators. One to make a lot of regular cobblestones, the other one to make the other types !"
 		"You can also use ultimine to vein mine all the special cobblestones"
 	]
+	quest.3538998835723E5A.title: "World Generation ?"
 	quest.36BC5E60221169CF.quest_desc: ["Grow some trees my twerking nearby and expand this little, tiny island"]
-	quest.7807C80BA3DC86F7.quest_desc: ["You destroy the leave and did not get a sapling ? There is one for you !"]
+	quest.7807C80BA3DC86F7.quest_desc: ["You destroyed the leaves and did not get a sapling ? There is one for you !"]
 	task.33EEB2BCDBC775A6.title: "Sapling"
 }

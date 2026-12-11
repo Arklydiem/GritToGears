@@ -114,8 +114,8 @@
 					type: "item"
 				}
 				{
-					id: "66652623F4E57940"
-					item: { count: 1, id: "minecraft:stick" }
+					id: "57E5140DED5002B5"
+					item: { count: 1, id: "constructionstick:wooden_stick" }
 					type: "item"
 				}
 			]
@@ -269,6 +269,9 @@
 				"6C1F64628AC9DA7B"
 				"7C925DE77F223DD9"
 			]
+			icon: {
+				id: "grittogears:primitive_enriched_cobblestone"
+			}
 			id: "3538998835723E5A"
 			tasks: [
 				{
@@ -480,6 +483,53 @@
 			]
 			x: -1.0d
 			y: 5.0d
+		}
+		{
+			dependencies: ["36BC5E60221169CF"]
+			id: "7E85594E93537EDC"
+			tasks: [
+				{
+					id: "297DB4C2C01EF243"
+					item: { count: 1, id: "exdeorum:oak_barrel" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "198ACE06D5685FD8"
+					item: { count: 1, id: "minecraft:dirt" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7E85594E93537EDC"]
+			id: "3DCB3236FE153AB0"
+			tasks: [
+				{
+					id: "3BB9E7420C58B082"
+					item: { count: 1, id: "minecraft:carrot" }
+					type: "item"
+				}
+				{
+					id: "09157CB21C5DDA15"
+					item: { count: 1, id: "minecraft:potato" }
+					type: "item"
+				}
+				{
+					id: "299FC410FC9C215D"
+					item: { count: 1, id: "minecraft:sugar_cane" }
+					type: "item"
+				}
+				{
+					id: "21DDCD9853D991D1"
+					item: { count: 1, id: "minecraft:beetroot" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
 		}
 	]
 }

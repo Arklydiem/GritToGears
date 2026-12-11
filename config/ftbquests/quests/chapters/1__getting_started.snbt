@@ -293,11 +293,18 @@
 		{
 			dependencies: ["28C697FE8F2F11A4"]
 			id: "7C925DE77F223DD9"
-			tasks: [{
-				id: "71A64022D8032E98"
-				item: { count: 1, id: "exdeorum:oak_crucible" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "71A64022D8032E98"
+					item: { count: 1, id: "exdeorum:oak_crucible" }
+					type: "item"
+				}
+				{
+					id: "784F534C65B6BE7D"
+					item: { count: 1, id: "minecraft:water_bucket" }
+					type: "item"
+				}
+			]
 			x: -1.0d
 			y: 7.0d
 		}
@@ -305,21 +312,15 @@
 			dependencies: [
 				"2D897B7172E13002"
 				"7C925DE77F223DD9"
+				"2F78DA6B135739DD"
 			]
-			hide_dependency_lines: true
+			hide_dependency_lines: false
 			id: "1460648C00479DDD"
-			tasks: [
-				{
-					id: "4D2707BF6FBBE467"
-					item: { count: 1, id: "minecraft:clay_ball" }
-					type: "item"
-				}
-				{
-					id: "34EB05314F069318"
-					item: { count: 1, id: "minecraft:bone_meal" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "4D2707BF6FBBE467"
+				item: { count: 1, id: "minecraft:clay_ball" }
+				type: "item"
+			}]
 			x: -1.0d
 			y: 6.0d
 		}
@@ -460,6 +461,25 @@
 			]
 			x: 0.0d
 			y: 9.0d
+		}
+		{
+			dependencies: ["36BC5E60221169CF"]
+			hide_dependency_lines: true
+			id: "2F78DA6B135739DD"
+			tasks: [
+				{
+					id: "38D9FAE21C03B0DA"
+					item: { count: 1, id: "minecraft:composter" }
+					type: "item"
+				}
+				{
+					id: "2405CEE015F44D87"
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 5.0d
 		}
 	]
 }

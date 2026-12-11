@@ -18,6 +18,7 @@ ServerEvents.recipes(event => {
         { id: /^create:grittogears\// }
     ]
     event.remove({ mod: 'create', not: kept })
+    event.remove({ mod: 'createaddition'})
     event.remove({ mod: 'create_mechanical_extruder' })
     event.remove({ mod: 'mechanicalexdeorum' })
 
@@ -86,6 +87,14 @@ ServerEvents.recipes(event => {
         C: 'minecraft:copper_ingot',
         B: primitiveCasing
     }).id('create:grittogears/mechanical_drill')
+
+    // Rolling Mill ---------------------------------------------
+    event.shaped('createaddition:rolling_mill', ['ISI', 'CSC', 'AAA'], {
+        A: 'create:primitive_alloy_casing',
+        I: 'alltheores:iron_plate',
+        C: 'alltheores:copper_plate',
+        S: 'create:shaft'
+    })
 
 })
 

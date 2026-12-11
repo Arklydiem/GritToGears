@@ -84,6 +84,18 @@ Follow [the namespace conventions](docs/namespace-conventions.md) for registry I
 - Include Better Compatibility Checker in both client and server packages. Select `config/bcc-common.toml` in the CurseForge client export and verify `overrides/config/bcc-common.toml` in the archive. Include the same file at `config/bcc-common.toml` in the server package.
 - Before publishing, inspect both archives and verify that the BCC name, version and metadata setting match, and that the version equals the published release version.
 
+### Dedicated server packages
+
+- When generating a dedicated server ZIP, always include the same Just Enough Items (JEI) JAR version used by the matching client release. Copy the installed JAR into the archive under `mods/` and verify its version against the client manifest.
+- Include JEI's required server-side dependencies, including the matching Mezz Config standalone JAR for JEI 19.76.1.484. Check required dependencies for server mods added or updated since the previous pack against the finished archive.
+- Modular Machinery Reborn registers its `fill_recipe_mmr` network channel only when JEI or EMI is loaded. Keep JEI in the dedicated server package even though its recipe browser is a client feature. Verify JEI and Modular Machinery Reborn are both present in the finished ZIP.
+
+### Changelogs
+
+- When asked for a changelog, write it in English to `changelogs/<version>.md`. Follow the structure and tone of [0.1.0-beta.2](changelogs/0.1.0-beta.2.md) and [0.1.0-beta.3](changelogs/0.1.0-beta.3.md).
+- Compare the final export with the previous published release. Use the manifests, archive contents, and project history to verify changes. Describe the net changes across those releases, including any fixes for issues players could encounter in the previous release.
+- Start with the pack version, Minecraft version, and loader. Group concise bullets by relevant topics such as mods, gameplay, recipes, quests, balancing, compatibility, and maintenance. Include exact versions for added mods and a before/after table for updated mods when applicable. Describe recipe changes in gameplay terms and reserve technical details for compatibility notes and maintenance.
+
 ### Export exclusions
 
 CurseForge export selections are independent of Git ignore rules. Stage publication files without changing the local instance and inspect the contents of both finished archives.

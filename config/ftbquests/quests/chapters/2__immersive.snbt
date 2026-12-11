@@ -1,0 +1,23 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2__immersive"
+	group: "6C0F6EACD9D0DF66"
+	icon: {
+		id: "immersiveengineering:hammer"
+	}
+	id: "46CAB9CA9C190712"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [{
+		id: "30C70310220B8BEB"
+		tasks: [{
+			id: "7D1595DFD6CB3445"
+			item: { count: 1, id: "immersiveengineering:hammer" }
+			type: "item"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

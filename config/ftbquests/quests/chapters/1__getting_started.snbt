@@ -254,6 +254,7 @@
 			dependencies: [
 				"28C697FE8F2F11A4"
 				"1460648C00479DDD"
+				"2F78DA6B135739DD"
 			]
 			id: "6C1F64628AC9DA7B"
 			tasks: [{
@@ -315,7 +316,6 @@
 			dependencies: [
 				"2D897B7172E13002"
 				"7C925DE77F223DD9"
-				"2F78DA6B135739DD"
 			]
 			hide_dependency_lines: false
 			id: "1460648C00479DDD"
@@ -530,6 +530,28 @@
 			]
 			x: 2.0d
 			y: 3.0d
+		}
+		{
+			can_repeat: true
+			icon: {
+				id: "minecraft:oak_sapling"
+			}
+			id: "7D797AD5E92B1402"
+			repeat_cooldown: 600
+			rewards: [{
+				id: "776203EB7D3646CF"
+				item: {
+					count: 1
+					id: "minecraft:oak_sapling"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "111EB4B692E970E5"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -2.5d
 		}
 	]
 }

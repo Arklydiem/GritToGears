@@ -10,14 +10,67 @@
 	images: [ ]
 	order_index: 1
 	quest_links: [ ]
-	quests: [{
-		id: "30C70310220B8BEB"
-		tasks: [{
-			id: "7D1595DFD6CB3445"
-			item: { count: 1, id: "immersiveengineering:hammer" }
-			type: "item"
-		}]
-		x: 0.0d
-		y: 0.0d
-	}]
+	quests: [
+		{
+			id: "30C70310220B8BEB"
+			tasks: [{
+				id: "7D1595DFD6CB3445"
+				item: { count: 1, id: "immersiveengineering:hammer" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["30C70310220B8BEB"]
+			id: "121B02F735E758F9"
+			tasks: [
+				{
+					id: "48B11E5C15D2321D"
+					item: { count: 1, id: "immersiveengineering:cokebrick" }
+					type: "item"
+				}
+				{
+					id: "34BC4086AECB633B"
+					item: { count: 1, id: "minecraft:stripped_oak_log" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["121B02F735E758F9"]
+			id: "17311137945CC942"
+			tasks: [{
+				id: "611C93E968BFBE9C"
+				item: { count: 1, id: "immersiveengineering:creosote_bucket" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["17311137945CC942"]
+			id: "0575B37504920EE8"
+			tasks: [{
+				id: "6C45A7880EF4D04A"
+				item: { count: 1, id: "create:spout" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["121B02F735E758F9"]
+			id: "3AAB6D6716264DD8"
+			tasks: [{
+				id: "14894C0ABC51AF2E"
+				item: { count: 1, id: "minecraft:charcoal" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+	]
 }

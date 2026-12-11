@@ -9,4 +9,7 @@ ServerEvents.recipes(event => {
     for (const piece of ['helmet', 'chestplate', 'leggings', 'boots']) {
         event.replaceInput({ id: `minecraft:iron_${piece}` }, 'minecraft:iron_ingot', 'alltheores:iron_plate')
     }
+
+    event.shapeless('minecraft:beetroot_seeds', ['minecraft:beetroot'])
+        .id('minecraft:beetroot_seeds')
 })

@@ -17,12 +17,11 @@ ServerEvents.recipes(event => {
         event.custom({
             type: 'create:pressing',
             ingredients: [{ tag: ingredientTag }],
-            results: [{ id: `alltheores:${material}_plate` }]
+            results: [{ id: `alltheores:${material}_plate`}]
         }).id(`create:grittogears/pressing/${material}_plate`)
     }
 
     for (const material of ingotMaterials) {
         pressPlate(material, `c:ingots/${material}`)
     }
-    pressPlate('diamond', 'c:gems/diamond')
 })

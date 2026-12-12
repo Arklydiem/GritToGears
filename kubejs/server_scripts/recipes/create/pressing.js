@@ -24,4 +24,5 @@ ServerEvents.recipes(event => {
     for (const material of ingotMaterials) {
         pressPlate(material, `c:ingots/${material}`)
     }
+
 })

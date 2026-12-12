@@ -36,6 +36,7 @@ ServerEvents.generateData('after_mods', event => {
             { id: 'minecraft:beetroot', chance: 25 },
             { id: 'minecraft:sugar_cane', chance: 25 },
             { id: 'minecraft:bamboo', chance: 25 },
+            { id: 'immersiveengineering:seed', chance: 25 }
         ]
     )
 

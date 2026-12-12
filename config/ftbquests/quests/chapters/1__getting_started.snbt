@@ -504,7 +504,10 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["7E85594E93537EDC"]
+			dependencies: [
+				"7E85594E93537EDC"
+				"5FE5C6F13129152F"
+			]
 			id: "3DCB3236FE153AB0"
 			tasks: [
 				{
@@ -525,6 +528,11 @@
 				{
 					id: "21DDCD9853D991D1"
 					item: { count: 1, id: "minecraft:beetroot" }
+					type: "item"
+				}
+				{
+					id: "3D5880800B89F0E1"
+					item: { count: 1, id: "immersiveengineering:seed" }
 					type: "item"
 				}
 			]

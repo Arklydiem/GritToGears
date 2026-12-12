@@ -1,5 +1,6 @@
 ServerEvents.recipes(event => {
     // Plates -------------------------------------------------------------------
+    event.remove({ mod: 'alltheores' })
     event.remove({ id: /^alltheores:crafting\/[a-z_]+\/plate$/ })
     event.remove({ id: /^alltheores:crafting\/+[a-z_]+\/rod$/ })
 

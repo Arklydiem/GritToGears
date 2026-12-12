@@ -51,17 +51,6 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["17311137945CC942"]
-			id: "0575B37504920EE8"
-			tasks: [{
-				id: "6C45A7880EF4D04A"
-				item: { count: 1, id: "create:spout" }
-				type: "item"
-			}]
-			x: 1.0d
-			y: 3.0d
-		}
-		{
 			dependencies: ["121B02F735E758F9"]
 			id: "3AAB6D6716264DD8"
 			tasks: [{

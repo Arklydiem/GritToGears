@@ -96,6 +96,14 @@ ServerEvents.recipes(event => {
         S: 'create:shaft'
     })
 
+    // Mill Stone ---------------------------------------------
+    event.shaped('create:millstone', ['MMM', 'ZGZ', 'CCC'], {
+        M: 'exdeorum:string_mesh',
+        Z: 'alltheores:zinc_plate',
+        G: 'create:cogwheel',
+        C: 'create:primitive_alloy_casing'
+    })
+
 })
 
 RecipeViewerEvents.removeEntriesCompletely('item', event => {

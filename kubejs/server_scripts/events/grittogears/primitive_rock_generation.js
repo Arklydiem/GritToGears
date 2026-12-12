@@ -15,11 +15,19 @@ function replaceGeneratedPrimitiveRock(event) {
     var generatedId = String(blockRegistry.getKey(event.getNewState().getBlock()))
     if (generatedId !== 'minecraft:cobblestone') return
 
-    var catalystId = String(blockRegistry.getKey(generatorLevel.getBlockState(event.getPos().below()).getBlock()))
+    const catalystsIds = [
+        String(blockRegistry.getKey(generatorLevel.getBlockState(event.getPos().below()).getBlock())),
+        String(blockRegistry.getKey(generatorLevel.getBlockState(event.getPos().above()).getBlock())),
+        String(blockRegistry.getKey(generatorLevel.getBlockState(event.getPos().north()).getBlock())),
+        String(blockRegistry.getKey(generatorLevel.getBlockState(event.getPos().south()).getBlock())),
+        String(blockRegistry.getKey(generatorLevel.getBlockState(event.getPos().east()).getBlock())),
+        String(blockRegistry.getKey(generatorLevel.getBlockState(event.getPos().west()).getBlock())),
+    ]
+
     var rockId
-    if (catalystId === 'grittogears:primitive_enriched_cobblestone') {
+    if (catalystsIds.includes('grittogears:primitive_enriched_cobblestone')) {
         rockId = primitiveGeneratorRockIds[generatorLevel.getRandom().nextInt(primitiveGeneratorRockIds.length)]
-    } else if (catalystId === 'grittogears:primitive_catalyst') {
+    } else if (catalystsIds.includes('grittogears:primitive_catalyst')) {
         rockId = enrichedGeneratorId
     } else {
         return

@@ -1,6 +1,7 @@
 const PrimitiveFluidPlaceBlockEvent = Java.loadClass('net.neoforged.neoforge.event.level.BlockEvent$FluidPlaceBlockEvent')
 const PrimitiveGeneratorRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
 const PrimitiveGeneratorResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
+const PrimitiveGeneratorServerLevel = Java.loadClass('net.minecraft.server.level.ServerLevel')
 
 const primitiveGeneratorRockIds = global.primitiveGeneratorRocks.map(id => PrimitiveGeneratorResourceLocation.parse(id))
 const enrichedGeneratorId = PrimitiveGeneratorResourceLocation.parse('grittogears:primitive_enriched_cobblestone')
@@ -26,6 +27,8 @@ function replaceGeneratedPrimitiveRock(event) {
 
     var rockId
     if (catalystsIds.includes('grittogears:primitive_enriched_cobblestone')) {
+        // Create caches the simulated output. Roll only when fluids interact in the real world.
+        if (!(generatorLevel instanceof PrimitiveGeneratorServerLevel)) return
         rockId = primitiveGeneratorRockIds[generatorLevel.getRandom().nextInt(primitiveGeneratorRockIds.length)]
     } else if (catalystsIds.includes('grittogears:primitive_catalyst')) {
         rockId = enrichedGeneratorId

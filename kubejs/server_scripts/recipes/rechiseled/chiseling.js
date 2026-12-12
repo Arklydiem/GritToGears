@@ -16,4 +16,7 @@ ServerEvents.generateData('after_mods', event => {
     function removeRecipe(id) {
         writeChiseling(id, { type: 'rechiseled:chiseling', entries: [], overwrite: true })
     }
+
+    chiseling(['immersiveengineering:treated_wood_horizontal', 'immersiveengineering:treated_wood_vertical', 'immersiveengineering:treated_wood_packaged'])
+
 })

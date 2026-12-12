@@ -45,6 +45,7 @@ lookupHistory.json
 /.mixin.out/
 /quantified-api.log
 /config/QuantifiedAPI/cache/
+/config/ars_nouveau/search_index/
 /ftbteambases/pending_purge.json
 
 /config/ftbchunks-client.snbt

@@ -6,6 +6,9 @@
 
 ServerEvents.recipes(event => {
     event.remove({ mod: 'immersiveengineering' })
+
+    event.shapeless('minecraft:string', ['9x immersiveengineering:hemp_fiber'])
+        .id('immersiveengineering:crafting/string_from_hemp_fiber')
 })
 
 RecipeViewerEvents.removeEntriesCompletely('item', event => {

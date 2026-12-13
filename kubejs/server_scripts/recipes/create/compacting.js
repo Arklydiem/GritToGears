@@ -41,4 +41,19 @@ ServerEvents.recipes(event => {
 
     pressMesh('alloy_mesh_fiber', [stringMesh].concat(Array(4).fill(alloy)), fiber)
     pressMesh('primitive_alloy_mesh', Array(4).fill(fiber).concat(Array(5).fill(stringMesh)), 'exdeorum:iron_mesh')
+
+    const alloyBrickInputs = Array(4).fill('minecraft:sandstone')
+        .concat(Array(4).fill('minecraft:bricks'), alloy)
+    event.recipes.create.compacting('4x immersiveengineering:alloybrick', alloyBrickInputs)
+        .id('create:grittogears/alloybrick')
+
+    const cokeBrickInputs = Array().concat(
+        Array(4).fill('minecraft:sandstone'),
+        Array(4).fill('minecraft:bricks'),
+        Array(4).fill('minecraft:charcoal'),
+        Array(1).fill('alltheores:brass_ingot'),
+    )
+    event.recipes.create.compacting('3x immersiveengineering:cokebrick', cokeBrickInputs)
+        .id('create:grittogears/cokebrick')
+
 })

@@ -9,6 +9,12 @@ ServerEvents.recipes(event => {
 
     event.shapeless('minecraft:string', ['9x immersiveengineering:hemp_fiber'])
         .id('immersiveengineering:crafting/string_from_hemp_fiber')
+
+    event.shaped('immersiveengineering:hammer', [' IA', ' SI', 'S  '], {
+        I: 'alltheores:iron_plate',
+        S: 'minecraft:stick',
+        A: 'create:primitive_alloy'
+    }).id('immersiveengineering:hammer')
 })
 
 RecipeViewerEvents.removeEntriesCompletely('item', event => {

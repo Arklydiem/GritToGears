@@ -1,0 +1,7 @@
+{
+  "parent": "grittogears:block/arcane_latex_refiner_runes",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "runes": "grittogears:block/arcane_latex_refiner_runes_active"
+  }
+}

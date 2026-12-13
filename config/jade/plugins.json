@@ -104,11 +104,22 @@
     "armory": true,
     "drawer": true
   },
+  "custommachinery": {
+    "machine_component_provider": true
+  },
   "ars_nouveau": {
     "mob_jar": true
   },
   "jadeaddons": {
     "equipment_requirement": ""
+  },
+  "cookingforblockheads": {
+    "fridge": true,
+    "oven": true,
+    "sink": true,
+    "preservation_chamber": true,
+    "milk_jar": true,
+    "toaster": true
   },
   "modular_machinery_reborn": {
     "machine_component_provider": true,

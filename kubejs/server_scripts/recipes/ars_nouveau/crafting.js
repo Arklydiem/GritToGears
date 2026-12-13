@@ -6,4 +6,8 @@ ServerEvents.recipes(event => {
         A: 'create:primitive_alloy'
     }).id('ars_nouveau:imbuement_chamber')
 
+    event.shaped('ars_elemental:yellow_archwood', ['LL ', 'LL '], {
+        L: 'ars_elemental:yellow_archwood_log',
+    }).id('ars_elemental:yellow_archwood')
+
 })

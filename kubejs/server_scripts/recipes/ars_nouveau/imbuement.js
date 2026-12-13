@@ -1,10 +1,6 @@
-ServerEvents.recipes( event => {
+ServerEvents.recipes(event => {
 
-    event.recipes.ars_nouveau.imbuement(
-        'minecraft:dark_oak_sapling', // input item
-        'ars_nouveau:red_archwood_sapling', // output
-        100, // source cost
-        []
-    )
+    event.recipes.ars_nouveau.imbuement('minecraft:cauldron', 'grittogears:arcana_latex_refiner', 4000, [])
+        .id('grittogears:imbuement/arcana_latex_refiner')
 
 })

@@ -1,0 +1,13 @@
+{
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "grittogears:block/arcane_latex_refiner_side",
+    "swirl": "grittogears:block/arcane_latex_refiner_swirl",
+    "wisps": "grittogears:block/arcane_latex_refiner_source_wisps"
+  },
+  "elements": [
+    {"from":[4.04,11.15,4.04],"to":[11.96,11.15,11.96],"shade":false,"faces":{"up":{"uv":[0,0,16,16],"texture":"#swirl"}}},
+    {"from":[4.6,13,8],"to":[11.4,19,8],"shade":false,"faces":{"north":{"uv":[0,0,16,16],"texture":"#wisps"},"south":{"uv":[0,0,16,16],"texture":"#wisps"}}},
+    {"from":[8,13,4.6],"to":[8,19,11.4],"shade":false,"faces":{"west":{"uv":[0,0,16,16],"texture":"#wisps"},"east":{"uv":[0,0,16,16],"texture":"#wisps"}}}
+  ]
+}

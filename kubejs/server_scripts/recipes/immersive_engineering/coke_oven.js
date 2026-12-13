@@ -1,9 +1,10 @@
-// Immersive Engineering JS example using the fields from immersiveengineering:cokeoven/coke.
-// ServerEvents.recipes(event => {
-//     event.recipes.immersiveengineering.coke_oven({
-//         creosote: 500,
-//         input: {basePredicate: {item: 'minecraft:coal'}, count: 16},
-//         result: {tag: 'c:coal_coke'},
-//         time: 6000
-//     }).id('grittogears:examples/coke_oven/coke')
-// })
+ServerEvents.recipes(event => {
+
+    event.recipes.immersiveengineering.coke_oven({
+        creosote: 50,
+        input: {basePredicate: {item: 'minecraft:oak_wood'}, count: 1},
+        result: {id: 'minecraft:charcoal', count: 1},
+        time: 1200
+    }).id('immersiveengineering:coke_oven/charcoal_from_stripped_logs')
+
+})

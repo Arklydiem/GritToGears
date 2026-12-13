@@ -12,4 +12,8 @@ ServerEvents.recipes(event => {
 
     event.shapeless('minecraft:beetroot_seeds', ['minecraft:beetroot'])
         .id('minecraft:beetroot_seeds')
+
+    event.shapeless('2x minecraft:flint', ['minecraft:gravel', 'minecraft:brush'])
+        .damageIngredient('minecraft:brush', 1)
+        .id('minecraft:flint')
 })

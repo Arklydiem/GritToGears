@@ -1,0 +1,75 @@
+{
+  "name": {"text": {"translate": "machine.grittogears.arcane_latex_refiner"}},
+  "appearance": {
+    "custommachinery:block": "grittogears:machine/arcane_latex_refiner",
+    "custommachinery:item": "grittogears:machine/arcane_latex_refiner",
+    "custommachinery:shape": "minecraft:cauldron",
+    "running": {
+      "custommachinery:block": "grittogears:machine/arcane_latex_refiner_running",
+      "custommachinery:light": 7
+    }
+  },
+  "components": [
+    {
+      "type": "custommachinery:fluid",
+      "id": "latex",
+      "mode": "input",
+      "capacity": 8000,
+      "unique": true,
+      "whitelist": ["#c:latex"]
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "reagent",
+      "mode": "input",
+      "capacity": 8000,
+      "unique": true
+    },
+    {
+      "type": "custommachinery:source",
+      "capacity": 100,
+      "maxOutput": 0
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "output",
+      "mode": "output"
+    }
+  ],
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "texture": "grittogears:textures/gui/arcane_latex_refiner.png"
+    },
+    {
+      "type": "custommachinery:text",
+      "x": 93,
+      "y": 10,
+      "alignment": "center",
+      "text": {"text": {"translate": "machine.grittogears.arcane_latex_refiner"}, "color": "#EAD5AC"}
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "latex",
+      "x": 30,
+      "y": 31,
+      "texture": "grittogears:textures/gui/latex_refiner_tank.png"
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "reagent",
+      "x": 68,
+      "y": 31,
+      "texture": "grittogears:textures/gui/latex_refiner_tank.png"
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 106,
+      "y": 45,
+      "texture_empty": "grittogears:textures/gui/latex_refiner_progress_empty.png",
+      "texture_filled": "grittogears:textures/gui/latex_refiner_progress_filled.png"
+    },
+    {"type": "custommachinery:slot", "id": "output", "x": 143, "y": 44},
+    {"type": "custommachinery:player_inventory", "x": 12, "y": 91}
+  ]
+}

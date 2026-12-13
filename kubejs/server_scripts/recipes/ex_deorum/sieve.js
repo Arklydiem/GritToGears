@@ -71,4 +71,12 @@ ServerEvents.generateData('after_mods', event => {
             {id: 'exdeorum:copper_ore_chunk', min: 1 , max: 4},
         ]
     )
+
+    // Primitive Enriched Gravel PrimitiveAlloy Mesh -------------------------------------------------------------------
+    sieve({mesh: meshes.stringMesh, item: 'minecraft:sand'},
+        [
+            {id: 'minecraft:cactus', chance: 25, min: 1 , max: 4},
+            {id: 'minecraft:kelp', chance: 25, min: 1 , max: 4},
+        ]
+    )
 })

@@ -1,0 +1,8 @@
+{
+  "loader": "fusion:model",
+  "type": "fusion:composite",
+  "models": [
+    "minecraft:block/cauldron",
+    "grittogears:block/arcane_latex_refiner_runes_running"
+  ]
+}

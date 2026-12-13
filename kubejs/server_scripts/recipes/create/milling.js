@@ -20,4 +20,16 @@ ServerEvents.recipes(event => {
     function removeRecipe(id) {
         event.remove({ type: type, id: id })
     }
+
+    event.recipes.create.milling({
+        results: [{ id: 'minecraft:gravel', chance: 1 }, { id: 'minecraft:flint', chance: 0.25}],
+        ingredients: [{ item: 'grittogears:primitive_enriched_gravel' }],
+        processing_time: 50
+    })
+
+    event.recipes.create.milling({
+        results: [{ id: 'minecraft:sand', chance: 1 }],
+        ingredients: [{ item: 'minecraft:gravel' }],
+        processing_time: 50
+    })
 })

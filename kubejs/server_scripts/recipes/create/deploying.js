@@ -24,4 +24,5 @@ ServerEvents.recipes(event => {
     function removeRecipe(id) {
         event.remove({ type: type, id: id })
     }
+
 })

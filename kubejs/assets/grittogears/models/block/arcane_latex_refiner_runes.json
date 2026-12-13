@@ -1,0 +1,14 @@
+{
+  "ambientocclusion": false,
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "minecraft:block/cauldron_side",
+    "runes": "grittogears:block/arcane_latex_refiner_runes"
+  },
+  "elements": [
+    {"from":[0,5,-0.01],"to":[16,13,-0.01],"shade":false,"faces":{"north":{"texture":"#runes","uv":[0,0,8,4]}}},
+    {"from":[16.01,5,0],"to":[16.01,13,16],"shade":false,"faces":{"east":{"texture":"#runes","uv":[8,0,16,4]}}},
+    {"from":[0,5,16.01],"to":[16,13,16.01],"shade":false,"faces":{"south":{"texture":"#runes","uv":[0,8,8,12]}}},
+    {"from":[-0.01,5,0],"to":[-0.01,13,16],"shade":false,"faces":{"west":{"texture":"#runes","uv":[8,8,16,12]}}}
+  ]
+}

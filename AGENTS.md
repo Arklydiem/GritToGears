@@ -86,9 +86,13 @@ Follow [the namespace conventions](docs/namespace-conventions.md) for registry I
 
 ### Dedicated server packages
 
+- Use the matching CurseForge client ZIP for the release manifest, loader, and pack overrides. Use the preceding dedicated server ZIP as the baseline for server-only files and mod selection. Compare the old and new client manifests by CurseForge project ID and file ID before applying additions, removals, and updates.
+- Match manifest files to locally installed JARs using their CurseForge file IDs. Review the side and required dependencies of each changed mod in its NeoForge metadata, including bundled libraries. If a required release JAR is absent, ask the user to install the matching file through CurseForge.
+- Place `mods/`, `config/`, `defaultconfigs/`, and `kubejs/` at the archive root. Copy current server-relevant overrides from the client export and keep prior server-only files that still apply. Preserve the pack's KubeJS scripts and assets. Exclude client preferences and generated state. Keep the license and update the dedicated server README with the release, Minecraft, NeoForge, Java, and installation instructions. Name the result `Grit-to-Gears-<version>-server.zip`.
 - When generating a dedicated server ZIP, always include the same Just Enough Items (JEI) JAR version used by the matching client release. Copy the installed JAR into the archive under `mods/` and verify its version against the client manifest.
 - Include JEI's required server-side dependencies, including the matching Mezz Config standalone JAR for JEI 19.76.1.484. Check required dependencies for server mods added or updated since the previous pack against the finished archive.
 - Modular Machinery Reborn registers its `fill_recipe_mmr` network channel only when JEI or EMI is loaded. Keep JEI in the dedicated server package even though its recipe browser is a client feature. Verify JEI and Modular Machinery Reborn are both present in the finished ZIP.
+- Reopen the finished ZIP and verify its layout, JAR filenames and hashes, release overrides, exclusions, and BCC settings. If the supplied client ZIP still declares an earlier BCC version, report that it needs a corrected export before distribution. Report archive inspection as static verification unless a dedicated server startup and matching client connection were tested.
 
 ### Changelogs
 
@@ -103,3 +107,4 @@ CurseForge export selections are independent of Git ignore rules. Stage publicat
 - Exclude all of config/jei/world/, backup copies in config/jei/ (including both jei-client.ini.bak.1 files), and config/jei_plus_plus-client-*.toml.bak.
 - Exclude machine and personal state such as config/sodium-fingerprint.json, config/ftbchunks-client.snbt, options.txt, command and lookup histories, account caches, and servers.dat_old. Include servers.dat in the client export only when it intentionally contains the curated multiplayer list.
 - Exclude development worlds, logs, crash reports, debug output, screenshots, editor and ProbeJS metadata, generated caches and temporary files (including config/spark/tmp/ and config/spark/tmp-client/), and FTB Team Bases runtime state such as ftbteambases/pending_purge.json. Preserve intentional pack configs, datapacks and structure templates.
+- Exclude the generated Ars Nouveau search index under `config/ars_nouveau/search_index/` and Better Compatibility Checker backups.

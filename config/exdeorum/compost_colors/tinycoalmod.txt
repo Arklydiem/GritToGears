@@ -1,0 +1,3 @@
+// Compost colors for tinycoalmod. You may add your own colors, change existing ones, or remove colors that aren't needed.
+tiny_charcoal, #332f23
+tiny_coal, #232225

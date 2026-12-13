@@ -1,0 +1,524 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2__immersive"
+	group: "6C0F6EACD9D0DF66"
+	icon: {
+		id: "immersiveengineering:hammer"
+	}
+	id: "46CAB9CA9C190712"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3176AD02C2994CFE"
+			tasks: [{
+				id: "2CB0AC03BE2EE165"
+				item: { count: 1, id: "immersiveengineering:hammer" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "46A72063973F737E"
+			tasks: [{
+				id: "4E746B0FDB174889"
+				item: { count: 1, id: "immersiveengineering:alloybrick" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			id: "28155B236DA2786B"
+			tasks: [{
+				id: "3A885C09C4636D60"
+				item: { count: 1, id: "alltheores:brass_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "2770D1FAA56FC9AE"
+			tasks: [{
+				id: "253A5F13BC72C6D4"
+				item: { count: 1, id: "immersiveengineering:cokebrick" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "153FC3BFE88B2766"
+			tasks: [
+				{
+					id: "6CAE8ACB0EA0618D"
+					item: { count: 1, id: "minecraft:charcoal" }
+					type: "item"
+				}
+				{
+					id: "314D0712F44CD0BF"
+					item: { count: 1, id: "immersiveengineering:creosote_bucket" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			id: "2BE094B0CB5E2391"
+			tasks: [{
+				id: "756F55ACDA78FA2D"
+				item: { count: 1, id: "create:spout" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			id: "27E4E72428BA053C"
+			tasks: [{
+				id: "72C8236AD95CDD96"
+				item: { count: 1, id: "immersiveengineering:treated_wood_horizontal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			id: "25A44D5F9E5C3EE4"
+			tasks: [{
+				id: "2FDA8EE054FD46FA"
+				item: { count: 1, id: "ars_nouveau:imbuement_chamber" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "32B2C50B893183C7"
+			tasks: [
+				{
+					id: "125D632B5CF5DCB0"
+					item: { count: 1, id: "ars_nouveau:blue_archwood_sapling" }
+					type: "item"
+				}
+				{
+					id: "71D30BF8E264751E"
+					item: { count: 1, id: "ars_nouveau:red_archwood_sapling" }
+					type: "item"
+				}
+				{
+					id: "566313ABBC4A4049"
+					item: { count: 1, id: "ars_nouveau:purple_archwood_sapling" }
+					type: "item"
+				}
+				{
+					id: "53509D42B4E58F09"
+					item: { count: 1, id: "ars_nouveau:green_archwood_sapling" }
+					type: "item"
+				}
+				{
+					id: "659841FB68A1985F"
+					item: { count: 1, id: "ars_elemental:yellow_archwood_sapling" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			id: "3CB6E42BC8ED783B"
+			tasks: [{
+				id: "661174BAC56940A8"
+				item: { count: 1, id: "ars_nouveau:purple_archwood_wood" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			id: "5654BF47F73ADF9B"
+			tasks: [{
+				id: "1D5875D792338970"
+				item: { count: 1, id: "ars_nouveau:inactive_vexing_charcoal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			id: "6F12C5F91C16269D"
+			tasks: [{
+				id: "2C62BC8802E4E71D"
+				item: { count: 1, id: "industrialforegoing:vexing_rubber" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 11.0d
+		}
+		{
+			id: "73513726E9D8CA0F"
+			tasks: [{
+				id: "5CF8CDED35A496A5"
+				item: { count: 1, id: "industrialforegoing:machine_frame_pity" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			id: "58F6F2441616A0AC"
+			tasks: [{
+				id: "1F1875C205B5100A"
+				item: { count: 1, id: "ars_nouveau:red_archwood_wood" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 8.0d
+		}
+		{
+			id: "780D637356EB7741"
+			tasks: [{
+				id: "1AC555825EAA8324"
+				item: { count: 1, id: "ars_nouveau:inactive_blazing_charcoal" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 9.0d
+		}
+		{
+			id: "6EBF3F042FF28837"
+			tasks: [{
+				id: "35B36CC883C7E516"
+				item: { count: 1, id: "ars_nouveau:vexing_charcoal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			id: "613891088EC7CD4A"
+			tasks: [{
+				id: "269A144B96A4475D"
+				item: { count: 1, id: "ars_nouveau:blazing_charcoal" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 10.0d
+		}
+		{
+			id: "577B33174A4D5DAE"
+			tasks: [{
+				id: "5E6694CF46325C97"
+				item: { count: 1, id: "industrialforegoing:blazing_rubber" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 11.0d
+		}
+		{
+			id: "53F19E50ABE569C4"
+			tasks: [{
+				id: "2C0ECBDF8F34D8E7"
+				item: { count: 1, id: "ars_nouveau:blue_archwood_wood" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 8.0d
+		}
+		{
+			id: "20AB6F611EDC4E99"
+			tasks: [{
+				id: "482375383225682B"
+				item: { count: 1, id: "ars_nouveau:inactive_cascading_charcoal" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 9.0d
+		}
+		{
+			id: "127DEA7CDA32E317"
+			tasks: [{
+				id: "3438638548A40A6D"
+				item: { count: 1, id: "ars_nouveau:cascading_charcoal" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 10.0d
+		}
+		{
+			id: "63794D5D851AFBC7"
+			tasks: [{
+				id: "20E057E814A0FC4A"
+				item: { count: 1, id: "industrialforegoing:cascading_rubber" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 11.0d
+		}
+		{
+			id: "11D93F4AF4CE4C93"
+			tasks: [{
+				id: "1D3D4352EC2B5A30"
+				item: { count: 1, id: "ars_nouveau:green_archwood_wood" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 8.0d
+		}
+		{
+			id: "3D414388F3C4AD4C"
+			tasks: [{
+				id: "26B5EACDE0F7AF8D"
+				item: { count: 1, id: "ars_nouveau:inactive_flourishing_charcoal" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 9.0d
+		}
+		{
+			id: "2A2E47B12CB52305"
+			tasks: [{
+				id: "18253565A0BD86A5"
+				item: { count: 1, id: "ars_nouveau:flourishing_charcoal" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 10.0d
+		}
+		{
+			id: "25F7B8C91C933F4F"
+			tasks: [{
+				id: "03B5DC04A695B04A"
+				item: { count: 1, id: "industrialforegoing:flourishing_rubber" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 11.0d
+		}
+		{
+			id: "2C3B3FF18DA701CC"
+			tasks: [{
+				id: "627B110F3B990384"
+				item: { count: 1, id: "ars_elemental:yellow_archwood" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			id: "317941E00BF8E31D"
+			tasks: [{
+				id: "734F4CC6E33C1A36"
+				item: { count: 1, id: "ars_nouveau:inactive_flashing_charcoal" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			id: "55A50DCEFE663418"
+			tasks: [{
+				id: "43AC9E27F7056C29"
+				item: { count: 1, id: "ars_nouveau:flashing_charcoal" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			id: "3817209C9265AB41"
+			tasks: [{
+				id: "60C998F07B639D3D"
+				item: { count: 1, id: "industrialforegoing:flashing_rubber" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 11.0d
+		}
+		{
+			id: "6855436F4E45CF52"
+			tasks: [{
+				id: "1311FA12592E6DDA"
+				item: { count: 1, id: "industrialforegoing:fluid_extractor" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 13.0d
+		}
+		{
+			id: "3CD15874B8CA5768"
+			tasks: [{
+				id: "2540C93C6401E66C"
+				item: { count: 1, id: "ars_nouveau:purple_archwood_resin_bucket" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			id: "557B2E71AAC160E5"
+			tasks: [{
+				id: "66FB06946884E50F"
+				item: { count: 1, id: "ars_nouveau:red_archwood_resin_bucket" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 14.0d
+		}
+		{
+			id: "7688D487A9A5123E"
+			tasks: [{
+				id: "74C7892E83085166"
+				item: { count: 1, id: "ars_nouveau:blue_archwood_resin_bucket" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 14.0d
+		}
+		{
+			id: "785CCE85B446BAFE"
+			tasks: [{
+				id: "33657F7A1F319E83"
+				item: { count: 1, id: "ars_nouveau:green_archwood_resin_bucket" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 14.0d
+		}
+		{
+			id: "2AE5804AC2A12BEC"
+			tasks: [{
+				id: "50AF538C237945D8"
+				item: { count: 1, id: "ars_elemental:yellow_archwood_resin_bucket" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 14.0d
+		}
+		{
+			id: "713DD8AED5F7B85D"
+			tasks: [{
+				id: "125E0988C43A7E25"
+				item: { count: 1, id: "industrialforegoing:cascading_latex_bucket" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 15.0d
+		}
+		{
+			id: "1D18A83A30A13A0B"
+			tasks: [{
+				id: "39BF572F00831891"
+				item: { count: 1, id: "industrialforegoing:blazing_latex_bucket" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 15.0d
+		}
+		{
+			id: "0C3216DABF96171C"
+			tasks: [{
+				id: "3ACEE03581590FC8"
+				item: { count: 1, id: "industrialforegoing:vexing_latex_bucket" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 15.0d
+		}
+		{
+			id: "1DC476377427993F"
+			tasks: [{
+				id: "55563ED754B02C35"
+				item: { count: 1, id: "industrialforegoing:flourishing_latex_bucket" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 15.0d
+		}
+		{
+			id: "39058164B52C9E5D"
+			tasks: [{
+				id: "159BF3FE7AE7A39A"
+				item: { count: 1, id: "industrialforegoing:flashing_latex_bucket" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 15.0d
+		}
+		{
+			id: "786C9992878AE7B5"
+			tasks: [{
+				id: "77BC462F0E8B0049"
+				item: { count: 1, id: "grittogears:arcana_latex_refiner" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			id: "340B59D8A5F9887D"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "2B5FF7C5AADA99BA"
+				item: { count: 1, id: "industrialforegoing:cascading_rubber" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 17.0d
+		}
+		{
+			id: "6DCC90868009EC5E"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "1B7E5FC1FD14725D"
+				item: { count: 1, id: "industrialforegoing:blazing_rubber" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 17.0d
+		}
+		{
+			id: "438BAD96EAD0DC96"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "4C427F704409B553"
+				item: { count: 1, id: "industrialforegoing:vexing_rubber" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 17.0d
+		}
+		{
+			id: "268881B550A686B3"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "6F42393B93276655"
+				item: { count: 1, id: "industrialforegoing:flourishing_rubber" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 17.0d
+		}
+		{
+			id: "03368B40D2A8343E"
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "42BE4CCF6E0589BE"
+				item: { count: 1, id: "industrialforegoing:flashing_rubber" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 17.0d
+		}
+	]
+}

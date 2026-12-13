@@ -1,6 +1,7 @@
 const PrimitiveFluidPlaceBlockEvent = Java.loadClass('net.neoforged.neoforge.event.level.BlockEvent$FluidPlaceBlockEvent')
 const PrimitiveGeneratorRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
 const PrimitiveGeneratorResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
+const PrimitiveGeneratorServerLevel = Java.loadClass('net.minecraft.server.level.ServerLevel')
 
 const primitiveGeneratorRockIds = global.primitiveGeneratorRocks.map(id => PrimitiveGeneratorResourceLocation.parse(id))
 const enrichedGeneratorId = PrimitiveGeneratorResourceLocation.parse('grittogears:primitive_enriched_cobblestone')
@@ -15,11 +16,21 @@ function replaceGeneratedPrimitiveRock(event) {
     var generatedId = String(blockRegistry.getKey(event.getNewState().getBlock()))
     if (generatedId !== 'minecraft:cobblestone') return
 
-    var catalystId = String(blockRegistry.getKey(generatorLevel.getBlockState(event.getPos().below()).getBlock()))
+    const catalystsIds = [
+        String(blockRegistry.getKey(generatorLevel.getBlockState(event.getPos().below()).getBlock())),
+        String(blockRegistry.getKey(generatorLevel.getBlockState(event.getPos().above()).getBlock())),
+        String(blockRegistry.getKey(generatorLevel.getBlockState(event.getPos().north()).getBlock())),
+        String(blockRegistry.getKey(generatorLevel.getBlockState(event.getPos().south()).getBlock())),
+        String(blockRegistry.getKey(generatorLevel.getBlockState(event.getPos().east()).getBlock())),
+        String(blockRegistry.getKey(generatorLevel.getBlockState(event.getPos().west()).getBlock())),
+    ]
+
     var rockId
-    if (catalystId === 'grittogears:primitive_enriched_cobblestone') {
+    if (catalystsIds.includes('grittogears:primitive_enriched_cobblestone')) {
+        // Create caches the simulated output. Roll only when fluids interact in the real world.
+        if (!(generatorLevel instanceof PrimitiveGeneratorServerLevel)) return
         rockId = primitiveGeneratorRockIds[generatorLevel.getRandom().nextInt(primitiveGeneratorRockIds.length)]
-    } else if (catalystId === 'grittogears:primitive_catalyst') {
+    } else if (catalystsIds.includes('grittogears:primitive_catalyst')) {
         rockId = enrichedGeneratorId
     } else {
         return

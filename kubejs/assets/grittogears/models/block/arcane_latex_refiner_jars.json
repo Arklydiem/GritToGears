@@ -1,0 +1,50 @@
+{
+  "loader": "fusion:model",
+  "type": "fusion:composite",
+  "models": [
+    {
+      "model": "ars_nouveau:block/source_jar/source_jar0",
+      "transform": [
+        {
+          "type": "translate",
+          "translation": [
+            -4.6,
+            4.2,
+            -4.6
+          ]
+        },
+        {
+          "type": "scale",
+          "scaling": 0.4,
+          "origin": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "model": "ars_nouveau:block/source_jar/source_jar0",
+      "transform": [
+        {
+          "type": "translate",
+          "translation": [
+            4.6,
+            3.2,
+            4.6
+          ]
+        },
+        {
+          "type": "scale",
+          "scaling": 0.4,
+          "origin": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "tooltip.grittogears.coke_oven_remaining": "Temps restant : %s",
+  "tooltip.grittogears.coke_oven_duration": "%s ticks",
+  "machine.grittogears.arcane_latex_refiner": "Raffineur de latex arcanique",
+  "gui.grittogears.latex_refiner.latex": "Latex",
+  "gui.grittogears.latex_refiner.reagent": "Réactif"
+}

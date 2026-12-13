@@ -1,4 +1,9 @@
 {
   "jade.modName.grittogears": "Grit to Gears",
-  "modmenu.nameTranslation.grittogears": "Grit to Gears"
+  "modmenu.nameTranslation.grittogears": "Grit to Gears",
+  "tooltip.grittogears.coke_oven_remaining": "Time remaining: %s",
+  "tooltip.grittogears.coke_oven_duration": "%s ticks",
+  "machine.grittogears.arcane_latex_refiner": "Arcane Latex Refiner",
+  "gui.grittogears.latex_refiner.latex": "Latex",
+  "gui.grittogears.latex_refiner.reagent": "Reagent"
 }

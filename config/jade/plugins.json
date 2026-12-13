@@ -52,9 +52,6 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
-  "jadeaddons": {
-    "equipment_requirement": ""
-  },
   "jadeaddons.create": {
     "filter": true,
     "backtank_capacity": true,
@@ -95,12 +92,34 @@
     "block_properties": false,
     "mod_name": true
   },
+  "jadearsnouveauprogress": {
+    "ars_nouveau_tooltip": true,
+    "show_tooltip": true,
+    "bar_only": false
+  },
   "balm": {
     "jade": true
   },
   "functionalstorage": {
     "armory": true,
     "drawer": true
+  },
+  "custommachinery": {
+    "machine_component_provider": true
+  },
+  "ars_nouveau": {
+    "mob_jar": true
+  },
+  "jadeaddons": {
+    "equipment_requirement": ""
+  },
+  "cookingforblockheads": {
+    "fridge": true,
+    "oven": true,
+    "sink": true,
+    "preservation_chamber": true,
+    "milk_jar": true,
+    "toaster": true
   },
   "modular_machinery_reborn": {
     "machine_component_provider": true,

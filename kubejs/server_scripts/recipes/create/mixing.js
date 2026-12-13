@@ -69,4 +69,5 @@ ServerEvents.recipes(event => {
         },
         { 'minecraft:lava': 8000 },
         'grittogears:primitive_catalyst', 1)
+
 })

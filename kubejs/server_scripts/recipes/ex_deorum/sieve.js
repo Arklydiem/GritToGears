@@ -36,6 +36,7 @@ ServerEvents.generateData('after_mods', event => {
             { id: 'minecraft:beetroot', chance: 25 },
             { id: 'minecraft:sugar_cane', chance: 25 },
             { id: 'minecraft:bamboo', chance: 25 },
+            { id: 'immersiveengineering:seed', chance: 25 }
         ]
     )
 
@@ -68,6 +69,14 @@ ServerEvents.generateData('after_mods', event => {
             {id: 'exdeorum:iron_ore_chunk', min: 1 , max: 4},
             {id: 'exdeorum:zinc_ore_chunk', min: 1 , max: 4},
             {id: 'exdeorum:copper_ore_chunk', min: 1 , max: 4},
+        ]
+    )
+
+    // Primitive Enriched Gravel PrimitiveAlloy Mesh -------------------------------------------------------------------
+    sieve({mesh: meshes.stringMesh, item: 'minecraft:sand'},
+        [
+            {id: 'minecraft:cactus', chance: 25, min: 1 , max: 4},
+            {id: 'minecraft:kelp', chance: 25, min: 1 , max: 4},
         ]
     )
 })

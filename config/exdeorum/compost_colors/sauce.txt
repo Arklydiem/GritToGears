@@ -1,0 +1,5 @@
+// Compost colors for sauce. You may add your own colors, change existing ones, or remove colors that aren't needed.
+anima_essence, #b1afaf
+book_of_friends, #808666
+grand_experience_gem, #c0ff3d
+supreme_experience_gem, #cfff3d

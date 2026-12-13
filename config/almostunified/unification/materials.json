@@ -5,6 +5,7 @@
   ],
   "priority_overrides": {
     "c:raw_materials/zinc": "alltheores",
+    "c:storage_blocks/raw_zinc": "alltheores",
     "c:ingots/zinc": "alltheores",
     "c:nuggets/zinc": "alltheores"
   },

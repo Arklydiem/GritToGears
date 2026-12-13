@@ -98,6 +98,7 @@ Follow [the namespace conventions](docs/namespace-conventions.md) for registry I
 
 - When asked for a changelog, write it in English to `changelogs/<version>.md`. Follow the structure and tone of [0.1.0-beta.2](changelogs/0.1.0-beta.2.md) and [0.1.0-beta.3](changelogs/0.1.0-beta.3.md).
 - Compare the final export with the previous published release. Use the manifests, archive contents, and project history to verify changes. Describe the net changes across those releases, including any fixes for issues players could encounter in the previous release.
+- Omit unchanged features, dependencies, and packaging decisions. Document a revert when it changes the previous published release, and describe what it restores or removes.
 - Start with the pack version, Minecraft version, and loader. Group concise bullets by relevant topics such as mods, gameplay, recipes, quests, balancing, compatibility, and maintenance. Include exact versions for added mods and a before/after table for updated mods when applicable. Describe recipe changes in gameplay terms and reserve technical details for compatibility notes and maintenance.
 
 ### Export exclusions

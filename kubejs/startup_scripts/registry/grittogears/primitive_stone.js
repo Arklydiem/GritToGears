@@ -55,6 +55,9 @@ StartupEvents.registry('block', event => {
             .tagBlock('minecraft:mineable/shovel')
     }
     event.create('grittogears:primitive_catalyst').displayName('Primitive Catalyst')
-        .textures({ all: 'minecraft:block/magma', particle: 'minecraft:block/magma' })
+        .textures({
+            all: 'grittogears:block/primitive_catalyst',
+            particle: 'grittogears:block/primitive_catalyst'
+        })
         .hardness(2).tagBlock('minecraft:mineable/pickaxe')
 })

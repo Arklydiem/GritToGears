@@ -21,6 +21,15 @@ ServerEvents.recipes(event => {
     event.remove({ id: /^alltheores:crafting\/hammer\/+[a-z_]+\/scrap_from_debris$/ })
     event.remove({ id: /^alltheores:crafting\/+[a-z_]+\/alloy_blending_from_dust$/ })
 
+    // Raw zinc storage ---------------------------------------------------------
+    event.remove({ id: 'create:crafting/materials/raw_zinc_block' })
+    event.remove({ id: 'create:crafting/materials/raw_zinc' })
+    event.shaped('alltheores:raw_zinc_block', ['ZZZ', 'ZZZ', 'ZZZ'], {
+        Z: '#c:raw_materials/zinc',
+    }).id('grittogears:crafting/raw_zinc_block')
+    event.shapeless('9x alltheores:raw_zinc', ['#c:storage_blocks/raw_zinc'])
+        .id('grittogears:crafting/raw_zinc_from_block')
+
     // Zinc nuggets -------------------------------------------------------------
     event.remove({ id: 'create:crafting/materials/zinc_nugget_from_decompacting' })
     event.remove({ id: 'alltheores:crafting/zinc/nugget_from_ingot' })

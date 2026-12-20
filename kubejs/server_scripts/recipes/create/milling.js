@@ -32,4 +32,10 @@ ServerEvents.recipes(event => {
         ingredients: [{ item: 'minecraft:gravel' }],
         processing_time: 50
     })
+
+    event.recipes.create.milling({
+        results: [{ id: 'grittogears:primitive_enriched_gravel', chance: 1 }, { id: 'grittogears:primitive_enriched_gravel', chance: 0.5 }],
+        ingredients: [{ item: 'grittogears:primitive_enriched_cobblestone' }],
+        processing_time: 50
+    })
 })

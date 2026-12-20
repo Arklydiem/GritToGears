@@ -39,7 +39,9 @@
   "gui": [
     {
       "type": "custommachinery:background",
-      "texture": "grittogears:textures/gui/arcane_latex_refiner.png"
+      "texture": "grittogears:textures/gui/arcane_latex_refiner.png",
+      "width": 186,
+      "height": 174
     },
     {
       "type": "custommachinery:text",
